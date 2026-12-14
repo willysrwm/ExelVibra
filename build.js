@@ -26,7 +26,8 @@ const BADGE_EN = { new: "New", quality: "Standout quality", crowd: "Crowd favori
 const secLabel = (id) => (sections.find((s) => s.id === id) || {}).label || id;
 const bySlug = Object.fromEntries(products.map((p) => [p.slug, p]));
 
-const FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">';
+const FAVICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2310201C%27/%3E%3Crect x=%2720%27 y=%2720%27 width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%23F5B700%27 transform=%27rotate(45 32 32)%27/%3E%3C/svg%3E">';
+const FONTS = FAVICON + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">';
 
 function langSelect() {
   return `<label class="lang" for="lang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg>
@@ -35,19 +36,26 @@ function langSelect() {
 
 function header(prefix) {
   return `<header class="top"><a class="logo" href="${prefix}index.html"><i aria-hidden="true"></i>ExelVibra</a>
-<nav class="main" aria-label="Main"><a href="${prefix}index.html#flash" data-i18n="secFlash">Flash &amp; Fresh</a><a href="${prefix}index.html#how" data-i18n="how">How we choose</a><a href="${prefix}index.html#disclosure" data-i18n="disc">Affiliate disclosure</a></nav>
+<nav class="main" aria-label="Main"><a href="${prefix}index.html#flash" data-i18n="secFlash">Flash &amp; Fresh</a><a href="${prefix}index.html#how" data-i18n="how">How we choose</a><a href="${prefix}guides.html">Guides</a><a href="${prefix}affiliate-disclosure.html" data-i18n="disc">Affiliate disclosure</a></nav>
 ${langSelect()}</header>`;
 }
 
-function footer() {
-  return `<footer><p class="amz">As an Amazon Associate I earn from qualifying purchases.</p><span data-i18n="foot">© 2026 ExelVibra. All rights reserved.</span></footer>`;
+function footer(prefix = "") {
+  const links = [
+    ["Home", "index.html"], ["Guides", "guides.html"], ["Editorial policy", "editorial-policy.html"],
+    ["Affiliate disclosure", "affiliate-disclosure.html"], ["Privacy policy", "privacy.html"],
+    ["Terms", "terms.html"], ["About", "about.html"]
+  ];
+  return `<footer><nav class="flinks" aria-label="Footer">${links.map((l) => `<a href="${prefix}${l[1]}">${l[0]}</a>`).join("")}</nav>
+<p class="amz">As an Amazon Associate I earn from qualifying purchases.</p>
+<p class="indep"><span data-i18n="foot">© 2026 ExelVibra. All rights reserved.</span> Independent publisher, not a store or retailer. Content is for information only. Prices and availability change, so check the store before you buy.</p></footer>`;
 }
 
 function card(p, prefix, opts = {}) {
   const note = opts.flash && p.flash ? `<p class="note">${esc(p.flash.note)}</p>` : `<p class="short">${esc(p.short)}</p>`;
   const deal = p.deal ? `<span class="deal">${esc(p.deal)}</span>` : "";
   return `<a class="card" href="${prefix}products/${p.slug}.html">
-<div class="thumb">${ICONS[p.icon] || ICONS.ring}<span class="badge ${p.badge}" data-i18n="${BADGE_KEY[p.badge]}">${BADGE_EN[p.badge]}</span>${deal}</div>
+<div class="thumb">${p.image ? `<img src="${prefix}${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="640" height="360">` : (ICONS[p.icon] || ICONS.ring)}<span class="badge ${p.badge}" data-i18n="${BADGE_KEY[p.badge]}">${BADGE_EN[p.badge]}</span>${deal}</div>
 <div class="cbody"><span class="cat" data-i18n="${(sections.find((s) => s.id === p.cat) || {}).key}">${esc(secLabel(p.cat))}</span><h3>${esc(p.name)}</h3>${note}<span class="more" data-i18n="read">Read the full review</span></div></a>`;
 }
 
@@ -86,6 +94,7 @@ ${header("")}
 <section id="flash"><div class="head"><h2 data-i18n="secFlash">Flash &amp; Fresh</h2><p data-i18n="secFlashSub">New arrivals, standout quality and limited stock. Check the store for today's price.</p></div>
 <div class="grid">${flash.map((p) => card(p, "", { flash: true })).join("")}</div></section>
 ${sectionHtml}
+<section id="guides"><div class="head"><h2>Christmas gift guide</h2><p>Not sure what to buy for whom? Our guide groups the picks by the person you are shopping for.</p></div><div class="actions" style="margin-top:0"><a class="btn primary" href="guides.html">Open the gift guide</a></div></section>
 <section id="how"><div class="head"><h2 data-i18n="how">How we choose</h2></div>
 <div class="criteria"><div><h3 data-i18n="c1t">Real demand</h3><p data-i18n="c1p">We look for products people keep searching for, not one-day spikes.</p></div>
 <div><h3 data-i18n="c2t">Useful in daily life</h3><p data-i18n="c2p">A product has to solve a clear problem.</p></div>
@@ -137,6 +146,7 @@ ${header("../")}
 <div class="meta"><span class="badge ${p.badge}" data-i18n="${BADGE_KEY[p.badge]}">${BADGE_EN[p.badge]}</span><span><span data-i18n="updated">Last updated</span> ${esc(config.updatedLabel)}</span></div>
 <p class="disc-note" data-i18n="discShort">We may earn a commission if you buy through links on this page, at no extra cost to you.</p>
 <p class="en-note" hidden data-i18n="enOnly">Article text is in English.</p>
+${p.image ? `<figure class="hero-img"><img src="../${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" width="1200" height="675">${p.imageCredit ? `<figcaption>${esc(p.imageCredit)}</figcaption>` : ""}</figure>` : ""}
 
 <div class="verdict"><h2 data-i18n="verdict">Quick verdict</h2><p class="text">${esc(p.verdict)}</p>
 <div class="fit"><div class="yes"><strong data-i18n="forwho">Best for</strong>${esc(p.bestFor)}</div><div class="no"><strong data-i18n="skip">Skip it if</strong>${esc(p.skipIf)}</div></div>
@@ -172,7 +182,7 @@ ${cta()}
 <h2 class="sec" data-i18n="related">You may also like</h2>
 <div class="related">${related}</div>
 </article></main>
-${footer()}
+${footer("../")}
 </div>
 <div class="sticky"><span class="nm">${esc(p.name)}</span><a class="btn primary" href="${esc(p.affiliate)}" data-aff="${p.slug}" rel="sponsored nofollow noopener" target="_blank" data-i18n="price">Check price</a></div>
 <script src="../assets/app.js"></script>
@@ -184,7 +194,31 @@ fs.mkdirSync(path.join(root, "products"), { recursive: true });
 fs.writeFileSync(path.join(root, "index.html"), buildHome());
 products.forEach((p) => fs.writeFileSync(path.join(root, "products", p.slug + ".html"), buildArticle(p)));
 
-const urls = ["/"].concat(products.map((p) => `/products/${p.slug}.html`));
+// Static pages (guide, legal, 404) are defined in pages.js
+const extraPages = require("./pages.js")({ products, bySlug, config, esc });
+function shell(pg) {
+  const P = pg.file === "404.html" ? "/" : "";
+  const url = base && pg.file !== "404.html" ? `<link rel="canonical" href="${base}/${pg.file}">` : "";
+  return `<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(pg.title)}</title>
+<meta name="description" content="${esc(pg.desc)}">
+${pg.noindex ? '<meta name="robots" content="noindex">' : ""}${url}
+${FONTS}
+<link rel="stylesheet" href="${P}assets/style.css">
+</head><body>
+<div class="wrap">
+${header(P)}
+<main><article class="article doc">${pg.body}</article></main>
+${footer(P)}
+</div>
+<script src="${P}assets/app.js"></script>
+</body></html>`;
+}
+extraPages.forEach((pg) => fs.writeFileSync(path.join(root, pg.file), shell(pg)));
+
+const urls = ["/"].concat(extraPages.filter((p) => !p.noindex).map((p) => "/" + p.file)).concat(products.map((p) => `/products/${p.slug}.html`));
 fs.writeFileSync(path.join(root, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${base}${u}</loc><lastmod>${config.updated}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 fs.writeFileSync(path.join(root, "robots.txt"), `User-agent: *\nAllow: /\n${base ? `Sitemap: ${base}/sitemap.xml\n` : ""}`);

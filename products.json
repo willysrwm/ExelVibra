@@ -35,7 +35,7 @@
       "icon": "ring",
       "badge": "new",
       "flash": {
-        "note": "Announced May 28, 2026 and 40% smaller than the Ring 4."
+        "note": "40% smaller than the Ring 4, announced May 28, 2026."
       },
       "deal": "",
       "affiliate": "https://link.amazon/B01jGy6hJ",
@@ -181,7 +181,10 @@
         "canon-g7x-mark-iii",
         "clicks-power-keyboard",
         "shark-chillpill"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "Oura Ring 5 product photo",
+      "imageCredit": ""
     },
     {
       "slug": "canon-g7x-mark-iii",
@@ -349,7 +352,10 @@
         "oura-ring-5",
         "clicks-power-keyboard",
         "lifx-mirror"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "Canon PowerShot G7 X Mark III product photo",
+      "imageCredit": ""
     },
     {
       "slug": "clicks-power-keyboard",
@@ -503,7 +509,10 @@
         "oura-ring-5",
         "canon-g7x-mark-iii",
         "lifx-mirror"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "Clicks Power Keyboard product photo",
+      "imageCredit": ""
     },
     {
       "slug": "shark-cryoglow",
@@ -658,7 +667,10 @@
         "dreame-pocket-cake",
         "lifx-mirror",
         "owala-freesip"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "Shark CryoGlow LED Face Mask product photo",
+      "imageCredit": ""
     },
     {
       "slug": "dreame-pocket-cake",
@@ -820,7 +832,10 @@
         "shark-cryoglow",
         "owala-freesip",
         "shark-chillpill"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "Dreame Pocket Cake Hair Dryer product photo",
+      "imageCredit": ""
     },
     {
       "slug": "shark-chillpill",
@@ -979,7 +994,10 @@
         "lifx-mirror",
         "owala-freesip",
         "dreame-pocket-cake"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "Shark ChillPill 3-in-1 Cooling System product photo",
+      "imageCredit": ""
     },
     {
       "slug": "lifx-mirror",
@@ -1137,7 +1155,10 @@
         "shark-chillpill",
         "shark-cryoglow",
         "clicks-power-keyboard"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "LIFX Smart Mirror product photo",
+      "imageCredit": ""
     },
     {
       "slug": "owala-freesip",
@@ -1291,7 +1312,10 @@
         "needoh-advent-calendar",
         "shark-chillpill",
         "dreame-pocket-cake"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "Owala FreeSip Insulated Bottle product photo",
+      "imageCredit": ""
     },
     {
       "slug": "needoh-advent-calendar",
@@ -1419,7 +1443,10 @@
         "owala-freesip",
         "dreame-pocket-cake",
         "shark-chillpill"
-      ]
+      ],
+      "image": "",
+      "imageAlt": "NeeDoh Squishmas Advent Calendar product photo",
+      "imageCredit": ""
     }
   ]
 }
