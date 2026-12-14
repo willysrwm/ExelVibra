@@ -1,0 +1,1425 @@
+{
+  "config": {
+    "siteName": "ExelVibra",
+    "siteUrl": "https://exelvibra.vercel.app",
+    "updated": "2026-12-14",
+    "updatedLabel": "December 14, 2026"
+  },
+  "sections": [
+    {
+      "id": "tech",
+      "key": "secTech",
+      "label": "Tech & Wearables"
+    },
+    {
+      "id": "beauty",
+      "key": "secBeauty",
+      "label": "Beauty & Self-care"
+    },
+    {
+      "id": "home",
+      "key": "secHome",
+      "label": "Home & Everyday"
+    },
+    {
+      "id": "gifts",
+      "key": "secGifts",
+      "label": "Gifts & Stocking Fillers"
+    }
+  ],
+  "products": [
+    {
+      "slug": "oura-ring-5",
+      "name": "Oura Ring 5",
+      "cat": "tech",
+      "icon": "ring",
+      "badge": "new",
+      "flash": {
+        "note": "Announced May 28, 2026 and 40% smaller than the Ring 4."
+      },
+      "deal": "",
+      "affiliate": "https://link.amazon/B01jGy6hJ",
+      "short": "The smart ring that shrank by 40 percent.",
+      "title": "Oura Ring 5 Review: Is the Smaller Smart Ring Worth It?",
+      "metaDesc": "Specs, battery life, the paid membership and who should upgrade. A plain-English review of the Oura Ring 5 based on Oura's own specs and published expert reviews.",
+      "verdict": "The Ring 5 keeps what Oura's rings already did well and makes the ring itself much smaller. If bulk kept you away from smart rings, this is the model to look at. If you already own a recent Oura ring, the new software features are not a reason to upgrade on their own.",
+      "bestFor": "First-time smart ring buyers who found earlier rings too chunky.",
+      "skipIf": "You already own a Gen3 or newer ring and like it, or you do not want an ongoing membership.",
+      "specs": [
+        [
+          "Width",
+          "6.09 mm"
+        ],
+        [
+          "Thickness",
+          "2.28 mm"
+        ],
+        [
+          "Size vs Ring 4",
+          "40% smaller (Oura)"
+        ],
+        [
+          "Battery",
+          "6 to 9 days (Oura)"
+        ],
+        [
+          "Water resistance",
+          "IP68, waterproof to 100 m"
+        ],
+        [
+          "Material",
+          "Titanium, six finishes"
+        ],
+        [
+          "Worn on",
+          "Index, middle or ring finger"
+        ],
+        [
+          "Announced",
+          "May 28, 2026"
+        ],
+        [
+          "Software",
+          "New features for members with Gen3 and newer rings"
+        ]
+      ],
+      "review": [
+        "Oura's launch post says the Ring 5 is 6.09 mm wide and 2.28 mm thick, which it describes as 40 percent smaller than the Ring 4. It uses redesigned, lower-profile sensor domes with 12 signal pathways, and Oura says this improves accuracy across finger types and skin tones. Treat accuracy claims as the maker's claims until independent tests confirm them.",
+        "Engadget scored the ring 9 out of 10. Its reviewer found it very similar to the Ring 4 apart from size and battery, and called the claimed seven days of battery conservative: the first low-battery warning arrived about nine days in. Engadget also criticized the app for hiding how much data it holds, and noted that choosing a color finish adds roughly $100.",
+        "The membership matters. Engadget reports that unlocking every feature requires a paid membership of about $6 a month or $70 a year. Pricing can change, so check Oura's site before you buy.",
+        "The software announced with the ring (Health Radar, GLP-1 Insights and AI-based guidance) is available to members with Gen3 and newer rings, according to Oura. That means the case for the Ring 5 rests on the smaller body and the battery, not on exclusive software."
+      ],
+      "pros": [
+        "Much smaller and less noticeable on the hand (Engadget)",
+        "A week or more of battery in the reviewer's use",
+        "Waterproof to 100 m (IP68)",
+        "Titanium body in six finishes",
+        "Can be worn on three different fingers"
+      ],
+      "cons": [
+        "Full features need a paid membership",
+        "Color finishes cost extra",
+        "Little changes from the Ring 4 beyond size and battery",
+        "The app can hide how much data is available (Engadget)"
+      ],
+      "compare": {
+        "title": "Ring 5 or keep your current Oura ring?",
+        "headers": [
+          "",
+          "Buy the Ring 5",
+          "Keep your current ring"
+        ],
+        "rows": [
+          [
+            "Size",
+            "40% smaller than the Ring 4",
+            "Unchanged"
+          ],
+          [
+            "New software features",
+            "Included for members",
+            "Also available to members with Gen3 and newer"
+          ],
+          [
+            "Battery",
+            "6 to 9 days (Oura)",
+            "Check your ring's own rating"
+          ],
+          [
+            "Cost",
+            "New ring plus membership",
+            "Membership only"
+          ]
+        ],
+        "takeaway": "Upgrade if the size of your current ring bothers you. If not, the new software is already within reach."
+      },
+      "howto": {
+        "title": "Set up your ring in the first week",
+        "steps": [
+          "Pick your size first. Use the maker's sizing guide and measure the finger you plan to wear it on. Oura says the ring can go on the index, middle or ring finger.",
+          "Wear it every night for the first two weeks. Wearables need time to learn your baseline, so expect rough scores at the start.",
+          "Charge it on a routine, for example while you shower, so the battery never surprises you.",
+          "Check the membership terms and set a reminder before your trial or first billing date."
+        ]
+      },
+      "checklist": [
+        "Confirm the return window and who pays return shipping before you order.",
+        "Wear the ring on your chosen finger for two full days, including a night.",
+        "Check that it does not press on your finger during workouts.",
+        "Decide whether you will keep the membership after the first month.",
+        "Check that the finish and size match what you ordered."
+      ],
+      "faq": [
+        [
+          "Does the Oura Ring 5 need a subscription?",
+          "Engadget reports that unlocking all features requires a paid membership, about $6 a month or $70 a year at launch. Check Oura's site for current terms."
+        ],
+        [
+          "How long does the battery last?",
+          "Oura gives a range of 6 to 9 days. Engadget's reviewer got a low-battery warning after about nine days."
+        ],
+        [
+          "Is it waterproof?",
+          "Oura lists IP68 and waterproof to 100 meters."
+        ],
+        [
+          "Is the Ring 5 worth it if I own a Ring 4?",
+          "Probably only if you want a smaller ring. Oura says the new software also reaches members with Gen3 and newer rings, and Engadget found the two rings very similar otherwise."
+        ]
+      ],
+      "sources": [
+        [
+          "Oura: Introducing Oura Ring 5",
+          "https://ouraring.com/blog/introducing-oura-ring-5/"
+        ],
+        [
+          "Engadget: Oura Ring 5 review",
+          "https://engadget.com/2201675/oura-ring-5-review"
+        ]
+      ],
+      "related": [
+        "canon-g7x-mark-iii",
+        "clicks-power-keyboard",
+        "shark-chillpill"
+      ]
+    },
+    {
+      "slug": "canon-g7x-mark-iii",
+      "name": "Canon PowerShot G7 X Mark III",
+      "cat": "tech",
+      "icon": "camera",
+      "badge": "quality",
+      "flash": null,
+      "deal": "",
+      "affiliate": "https://link.amazon/B06xqS02j",
+      "short": "A pocket camera with a 1-inch sensor and a bright zoom lens.",
+      "title": "Canon PowerShot G7 X Mark III Review: A Pocket Camera for Vlogs and Travel",
+      "metaDesc": "Sensor, lens, video, battery life and one streaming catch to know about. A plain-English look at the Canon PowerShot G7 X Mark III based on Canon's specifications.",
+      "verdict": "A compact camera that gives you a larger sensor, a bright zoom lens and a microphone jack in a body you can carry anywhere. It suits travel photos and vlogging. The battery is short, there is no viewfinder, and one live streaming feature is missing on newer units.",
+      "bestFor": "Vloggers and travelers who want more than a phone camera without carrying a big camera.",
+      "skipIf": "You need long zoom, a viewfinder or all-day battery life.",
+      "specs": [
+        [
+          "Sensor",
+          "1.0-type stacked CMOS, about 20.1 MP"
+        ],
+        [
+          "Lens",
+          "24-100 mm equivalent, f/1.8-2.8, 4.2x optical zoom"
+        ],
+        [
+          "Video",
+          "4K, and Full HD at 120 fps"
+        ],
+        [
+          "Stabilization",
+          "Optical, about 4 stops, plus 5-axis dynamic IS"
+        ],
+        [
+          "Screen",
+          "3.0 in tilting touchscreen"
+        ],
+        [
+          "Microphone input",
+          "3.5 mm"
+        ],
+        [
+          "Battery",
+          "About 265 shots (about 320 in Eco mode)"
+        ],
+        [
+          "Weight",
+          "About 304 g with battery and card"
+        ],
+        [
+          "Burst",
+          "About 20 shots per second"
+        ],
+        [
+          "ISO",
+          "125 to 12,800 (25,600 expanded)"
+        ]
+      ],
+      "review": [
+        "On paper, the draw is the sensor and the lens. Canon lists a 1.0-type stacked CMOS sensor with about 20.1 effective megapixels and a 24-100 mm equivalent lens that opens to f/1.8 at the wide end. A larger sensor and a bright lens help in dim rooms and give softer backgrounds. Modern phones process images heavily, so compare sample photos yourself.",
+        "For video it records 4K and has a 3.5 mm microphone input, which matters if you care about sound. The tilting 3-inch touchscreen helps you frame yourself.",
+        "Two limits stand out. Canon rates battery life at about 265 shots, or about 320 in Eco mode, so plan on a spare battery for a full day out. Canon's page also notes that YouTube live streaming is not included on units shipped from August 2025, while earlier units can add it through a firmware update from July 2025. If live streaming matters to you, confirm it with the seller first.",
+        "The camera first launched in 2019, so it is not new. It appeared on Fox's 2026 list of viral gifts, which is why it is on this page."
+      ],
+      "pros": [
+        "Large 1-inch sensor in a pocketable body",
+        "Bright 24-100 mm f/1.8-2.8 zoom lens",
+        "4K video and a 3.5 mm microphone input",
+        "Tilting touchscreen for framing yourself",
+        "About 20 shots per second in burst mode"
+      ],
+      "cons": [
+        "Battery rated for about 265 shots",
+        "No viewfinder, so you frame on the screen",
+        "Zoom stops at 100 mm equivalent",
+        "YouTube live streaming is not included on units shipped from August 2025 (Canon)"
+      ],
+      "compare": {
+        "title": "Camera or phone?",
+        "headers": [
+          "",
+          "PowerShot G7 X Mark III",
+          "Typical phone"
+        ],
+        "rows": [
+          [
+            "Sensor",
+            "1.0-type, about 20.1 MP",
+            "Varies by model, check the specs"
+          ],
+          [
+            "Optical zoom",
+            "4.2x (24-100 mm)",
+            "Depends on the lenses on your model"
+          ],
+          [
+            "Microphone input",
+            "3.5 mm jack",
+            "Usually needs an adapter or accessory"
+          ],
+          [
+            "Battery",
+            "About 265 shots",
+            "All day, shared with everything else"
+          ],
+          [
+            "Carry",
+            "An extra device to bring",
+            "Already with you"
+          ]
+        ],
+        "takeaway": "Buy it if you vlog or want better low-light and zoom than your phone. If you only post casual photos, your phone may be enough."
+      },
+      "howto": {
+        "title": "Set it up for vlogging",
+        "steps": [
+          "Format the memory card in the camera before first use.",
+          "Plug a microphone into the 3.5 mm input so your voice is clear.",
+          "Flip the tilting screen toward you, frame yourself and check focus before you record.",
+          "Record in 4K and use the 120 fps Full HD mode for slow motion.",
+          "Carry a spare battery and charge the main one the night before."
+        ]
+      },
+      "checklist": [
+        "Ask the seller whether your unit includes YouTube live streaming if you need it.",
+        "Check the lens and screen for marks when it arrives.",
+        "Shoot the same scene in daylight and in a dim room, then compare with your phone.",
+        "Record ten minutes of video with a microphone and listen to the audio.",
+        "Check the battery after a day of normal use.",
+        "Confirm the return window before you open every accessory."
+      ],
+      "faq": [
+        [
+          "Does it shoot 4K video?",
+          "Yes. Canon lists 4K movies and Full HD at 120 fps."
+        ],
+        [
+          "Does it have a microphone jack?",
+          "Yes, a 3.5 mm microphone input."
+        ],
+        [
+          "How long does the battery last?",
+          "Canon rates about 265 shots, and about 320 in Eco mode."
+        ],
+        [
+          "Can it live stream to YouTube?",
+          "Canon notes that live streaming is not included on units shipped from August 2025. Earlier units can add it through firmware from July 2025. Ask the seller which version you are getting."
+        ],
+        [
+          "Is it good in low light?",
+          "It has a 1.0-type sensor and a lens that opens to f/1.8. Compare sample images in the lighting you usually shoot in."
+        ]
+      ],
+      "sources": [
+        [
+          "Canon Europe: PowerShot G7 X Mark III specifications",
+          "https://www.canon-europe.com/cameras/powershot-g7-x-mark-iii/specifications/"
+        ],
+        [
+          "Fox: viral gifts of the year",
+          "https://www.fox5atlanta.com/news/gift-guide-viral-gifts"
+        ]
+      ],
+      "related": [
+        "oura-ring-5",
+        "clicks-power-keyboard",
+        "lifx-mirror"
+      ]
+    },
+    {
+      "slug": "clicks-power-keyboard",
+      "name": "Clicks Power Keyboard",
+      "cat": "tech",
+      "icon": "keyboard",
+      "badge": "new",
+      "flash": {
+        "note": "A slide-out keyboard with a 2,150 mAh battery that snaps on with MagSafe or Qi2."
+      },
+      "deal": "",
+      "affiliate": "https://link.amazon/B002ALsJ0",
+      "short": "A slide-out physical keyboard with a built-in battery for MagSafe and Qi2 phones.",
+      "title": "Clicks Power Keyboard Review: A Physical Keyboard That Snaps onto Your Phone",
+      "metaDesc": "How the Clicks Power Keyboard attaches, which phones it suits, its 2,150 mAh battery and what to check before you buy. Based on launch coverage and the maker's page.",
+      "verdict": "It brings physical, BlackBerry-style keys to the phone you already own and adds a battery. It suits people who type a lot on their phone and have a magnetic-charging model. If you rarely write long messages, a touchscreen is fine.",
+      "bestFor": "Heavy texters and email writers who miss physical keys.",
+      "skipIf": "Your phone has no MagSafe or Qi2 magnet setup, or you mostly read and scroll.",
+      "specs": [
+        [
+          "Attaches",
+          "Magnetically via MagSafe or Qi2 (TechCrunch)"
+        ],
+        [
+          "Battery",
+          "2,150 mAh built in"
+        ],
+        [
+          "Fit",
+          "Slider positions for different phone sizes"
+        ],
+        [
+          "Orientation",
+          "Portrait or landscape"
+        ],
+        [
+          "Cases",
+          "Works with existing phone cases (TechCrunch)"
+        ],
+        [
+          "Other devices",
+          "Tablets, smart TVs, AR and VR headsets"
+        ],
+        [
+          "Setup",
+          "Clicks app for iOS and Android"
+        ],
+        [
+          "Preorders opened",
+          "January 2, 2026"
+        ]
+      ],
+      "review": [
+        "TechCrunch covered the launch in January 2026. The keyboard snaps onto a phone with MagSafe or Qi2 magnets, and sliders let it fit different phone sizes. It works in portrait and landscape and, according to the article, with existing cases.",
+        "Inside is a 2,150 mAh battery, and TechRadar's headline says the keyboard also doubles as a wireless charger for the phone. Settings are managed in the Clicks app.",
+        "The maker's product page says more than 50,000 units have sold. That is a company claim, so read independent reviews of typing comfort before you decide.",
+        "It can also pair with tablets, smart TVs and headsets, where TechCrunch says it works independently of the device it is paired with."
+      ],
+      "pros": [
+        "Physical keys on the phone you already own",
+        "Built-in battery that can charge the phone (TechRadar)",
+        "Sliders fit several phone sizes",
+        "Works with existing cases (TechCrunch)",
+        "Also pairs with tablets and TVs"
+      ],
+      "cons": [
+        "Needs a phone or case with MagSafe or Qi2 magnets",
+        "Adds thickness and weight to the phone",
+        "Typing comfort varies by person, so the return policy matters"
+      ],
+      "compare": {
+        "title": "Physical keyboard or on-screen keyboard?",
+        "headers": [
+          "",
+          "Clicks Power Keyboard",
+          "On-screen keyboard"
+        ],
+        "rows": [
+          [
+            "Typing feel",
+            "Tactile keys",
+            "Flat glass with autocorrect help"
+          ],
+          [
+            "Screen space",
+            "Keys sit outside the screen",
+            "The keyboard covers part of the screen"
+          ],
+          [
+            "Portability",
+            "An extra attachment",
+            "Nothing extra"
+          ],
+          [
+            "Battery",
+            "Built-in 2,150 mAh",
+            "Phone battery only"
+          ]
+        ],
+        "takeaway": "Choose the Clicks keyboard if you write a lot and want more screen for the content. Stay on glass if you mostly tap short replies."
+      },
+      "howto": {
+        "title": "Get it working on day one",
+        "steps": [
+          "Check that your phone supports MagSafe or Qi2, or that your case has compatible magnets.",
+          "Attach the keyboard and slide it to fit your phone size, in portrait or landscape.",
+          "Install the Clicks app and set your shortcuts and settings.",
+          "Give yourself a week of daily typing before you judge it. Physical keys take a short while to get used to."
+        ]
+      },
+      "checklist": [
+        "Confirm your phone or case has magnets compatible with MagSafe or Qi2.",
+        "Check your phone model on the maker's compatibility information.",
+        "Type one long email with it on the first day.",
+        "Check it fits your usual pocket or bag with the case on.",
+        "Check current availability and shipping estimates before you order."
+      ],
+      "faq": [
+        [
+          "Which phones does it work with?",
+          "Phones with MagSafe or Qi2 magnets, and TechCrunch says it also works with existing cases. Check the maker's compatibility information for your model."
+        ],
+        [
+          "Does it have its own battery?",
+          "Yes. TechCrunch reports a built-in 2,150 mAh battery."
+        ],
+        [
+          "Does it work with tablets?",
+          "TechCrunch says it works with tablets, smart TVs and other devices."
+        ],
+        [
+          "When did it launch?",
+          "Preorders opened on January 2, 2026, with shipping expected in the spring."
+        ]
+      ],
+      "sources": [
+        [
+          "TechCrunch: Clicks Power Keyboard launch",
+          "https://techcrunch.com/2026/01/02/clicks-debuts-its-own-take-on-the-blackberry-smartphone-plus-a-79-snap-on-mobile-keyboard/"
+        ],
+        [
+          "TechRadar: Clicks Power Keyboard",
+          "https://www.techradar.com/phones/phone-accessories/the-new-clicks-power-keyboard-can-turn-your-phone-into-a-blackberry-and-it-doubles-as-a-wireless-charger-too"
+        ],
+        [
+          "Clicks: Power Keyboard product page",
+          "https://clicks.tech/products/powerkeyboard"
+        ]
+      ],
+      "related": [
+        "oura-ring-5",
+        "canon-g7x-mark-iii",
+        "lifx-mirror"
+      ]
+    },
+    {
+      "slug": "shark-cryoglow",
+      "name": "Shark CryoGlow LED Face Mask",
+      "cat": "beauty",
+      "icon": "mask",
+      "badge": "rated",
+      "flash": null,
+      "deal": "",
+      "affiliate": "https://link.amazon/B01761I6i",
+      "short": "An at-home LED mask with built-in under-eye cooling.",
+      "title": "Shark CryoGlow LED Face Mask Review: Is It Worth It?",
+      "metaDesc": "Modes, under-eye cooling, battery, weight and the honest limits of LED masks. A plain-English review of the Shark CryoGlow based on published expert testing.",
+      "verdict": "TechRadar rated it 4.5 out of 5 and called the under-eye cooling its standout feature. It is pricey, bulky and built around a daily routine. Results in the review were modest, so it suits people who enjoy a consistent skincare ritual more than people who expect quick changes.",
+      "bestFor": "People who want an at-home alternative to salon LED sessions and will stick to a routine.",
+      "skipIf": "You travel often, want the lowest price, or expect fast and dramatic results.",
+      "specs": [
+        [
+          "Light",
+          "Red, blue and deep infrared LEDs"
+        ],
+        [
+          "LEDs",
+          "160 tri-wick LEDs"
+        ],
+        [
+          "Modes",
+          "Better Aging, Blemish Repair, Skin Sustain, Under-Eye Revive"
+        ],
+        [
+          "Session length",
+          "About 4 to 15 minutes, depending on mode"
+        ],
+        [
+          "Under-eye cooling",
+          "Cooling pads with a fan, three intensity levels"
+        ],
+        [
+          "Weight",
+          "675 g"
+        ],
+        [
+          "Battery",
+          "Roughly three to four treatments per charge"
+        ],
+        [
+          "Charging",
+          "USB-C through the wired remote"
+        ]
+      ],
+      "review": [
+        "The mask has four modes. Better Aging uses red and infrared light for about 6 minutes on an 8-week course. Blemish Repair adds blue light for about 8 minutes on a 4-week course. Skin Sustain uses all three lights for about 4 minutes as maintenance. Under-Eye Revive is cooling only, for up to 15 minutes. These details come from TechRadar's review.",
+        "TechRadar's reviewer liked the cooling pads most, found the mask comfortable, and said the routine prompted a daily moisturizing habit. Improvements to acne and fine lines were modest and anecdotal, and benefits faded during a break. The reviewer also notes that long-term benefits and risks are not yet well studied.",
+        "Practicalities matter. The rigid shell weighs 675 g and is one size, the battery covers roughly three or four treatments, and it cannot go in checked luggage. The reviewer got eye strain and headaches from using screens in dim light while wearing it.",
+        "LED masks are cosmetic devices, not medical treatment. If you have a skin condition, are pregnant, or take medication that makes your skin sensitive to light, ask a doctor or dermatologist before you use one."
+      ],
+      "pros": [
+        "Under-eye cooling is the standout feature (TechRadar)",
+        "Four modes, including a short maintenance mode",
+        "Comfortable fit with adjustable straps",
+        "Can replace some salon visits and single-use eye masks"
+      ],
+      "cons": [
+        "Expensive",
+        "Heavy, rigid shell at 675 g",
+        "Short battery, about three to four treatments per charge",
+        "Results were modest in the review",
+        "Not suited to travel (cannot go in checked luggage)"
+      ],
+      "compare": {
+        "title": "CryoGlow or the alternatives?",
+        "headers": [
+          "",
+          "Shark CryoGlow",
+          "Cheaper LED-only mask",
+          "Salon LED sessions"
+        ],
+        "rows": [
+          [
+            "Convenience",
+            "At home, any time",
+            "At home, any time",
+            "Appointment needed"
+          ],
+          [
+            "Under-eye cooling",
+            "Built in",
+            "LED only",
+            "Varies by salon"
+          ],
+          [
+            "Portability",
+            "Bulky, 675 g",
+            "Often lighter",
+            "Not applicable"
+          ],
+          [
+            "Ongoing cost",
+            "One purchase",
+            "One purchase",
+            "Pay per session"
+          ]
+        ],
+        "takeaway": "Choose the CryoGlow for the cooling and the convenience. Choose a cheaper LED-only mask if budget matters more."
+      },
+      "howto": {
+        "title": "Use it well",
+        "steps": [
+          "Pick the mode for your goal. Better Aging runs about 6 minutes on an 8-week course, and Blemish Repair about 8 minutes on a 4-week course (TechRadar).",
+          "Start with clean skin.",
+          "Use Under-Eye Revive, the cooling-only mode, for up to 15 minutes when you want the cooling without the LEDs.",
+          "Keep a calendar. In the review, results needed continued use beyond the first eight weeks.",
+          "Charge it after three or four treatments, and keep it in your carry-on, not checked luggage."
+        ]
+      },
+      "checklist": [
+        "Read the return policy. Some effects take weeks to judge.",
+        "Check that the mask and straps fit your head comfortably.",
+        "Run one full routine, including the cooling pads, on day one.",
+        "Confirm what is included. TechRadar notes a second pair of cooling pads comes in the box.",
+        "Ask a doctor first if you have a skin condition or take light-sensitizing medication."
+      ],
+      "faq": [
+        [
+          "How long are the sessions?",
+          "About 4 to 8 minutes for the LED modes and up to 15 minutes for under-eye cooling, according to TechRadar."
+        ],
+        [
+          "How often should I use it?",
+          "Follow the maker's plan. TechRadar describes an 8-week course for Better Aging and a 4-week course for Blemish Repair."
+        ],
+        [
+          "Can I take it on a plane?",
+          "TechRadar notes it cannot go in checked luggage because of the battery."
+        ],
+        [
+          "Does it work?",
+          "TechRadar's reviewer saw modest, anecdotal improvements and says long-term benefits and risks are not yet well studied."
+        ]
+      ],
+      "sources": [
+        [
+          "TechRadar: Shark CryoGlow review",
+          "https://www.techradar.com/health-fitness/shark-cryoglow-review"
+        ],
+        [
+          "Fox: viral gifts of the year",
+          "https://www.fox5atlanta.com/news/gift-guide-viral-gifts"
+        ]
+      ],
+      "related": [
+        "dreame-pocket-cake",
+        "lifx-mirror",
+        "owala-freesip"
+      ]
+    },
+    {
+      "slug": "dreame-pocket-cake",
+      "name": "Dreame Pocket Cake Hair Dryer",
+      "cat": "beauty",
+      "icon": "dryer",
+      "badge": "new",
+      "flash": null,
+      "deal": "",
+      "affiliate": "https://link.amazon/B0emjb3HL",
+      "short": "A phone-sized folding hair dryer with a built-in oil dispenser.",
+      "title": "Dreame Pocket Cake Hair Dryer Review: A Folding Dryer for Travel",
+      "metaDesc": "Motor speed, folding design, oil dispenser and the voltage question to check before you buy. A plain-English look at the Dreame Pocket Cake based on launch specs and a review of the related Dreame Pocket.",
+      "verdict": "The Pocket Cake is built for small bags and quick drying, and its spec sheet is strong for the size. Check the voltage for your country before you buy, because that matters most if you plan to travel with it.",
+      "bestFor": "Frequent travelers and small-space dwellers who want a compact dryer.",
+      "skipIf": "You have thick, curly or coily hair that needs a diffuser, or you want a quiet dryer.",
+      "specs": [
+        [
+          "Weight",
+          "About 300 g"
+        ],
+        [
+          "Motor",
+          "110,000 RPM"
+        ],
+        [
+          "Airflow",
+          "Up to 70 m/s"
+        ],
+        [
+          "Heat modes",
+          "Four"
+        ],
+        [
+          "Speed settings",
+          "Two"
+        ],
+        [
+          "Ions",
+          "300 million negative ions"
+        ],
+        [
+          "Folding",
+          "180-degree hinge, about phone-sized when folded"
+        ],
+        [
+          "Oil dispenser",
+          "Built in (camellia, jojoba and grape seed oils)"
+        ],
+        [
+          "Colors",
+          "Five"
+        ],
+        [
+          "Voltage",
+          "Not stated in launch details, so check your regional listing"
+        ]
+      ],
+      "review": [
+        "Launch coverage from Gizmochina lists a 110,000 RPM motor, airflow up to 70 m/s, four heat modes and two speeds. A sensor checks air temperature 300 times a second, and the body folds 180 degrees to about the size of a phone. A detachable rear cover makes it easier to clean dust from the intake.",
+        "The most detailed hands-on review we found, from TechRadar, covers the related Dreame Pocket, so treat its numbers as a guide and not as a measurement of this exact model. TechRadar's reviewer found it light, quick and surprisingly powerful for its size. On long, fine hair, rough drying took about two and a half minutes on the Warm/High setting.",
+        "The same review lists drawbacks that may carry over: noise of about 79 dB, bulky attachments, a curling nozzle that disappointed, no diffuser, and a version that was not dual voltage. If you have curly or coily hair, the missing diffuser matters.",
+        "The built-in oil dispenser is the unusual feature. The oils are scented to match each color, so skip it if you are sensitive to fragrance. Fox's gift guide calls the Pocket Cake a dual voltage dryer, but the launch details do not say, so confirm the voltage on your own product page."
+      ],
+      "pros": [
+        "Folds to roughly phone size and weighs about 300 g",
+        "High-speed motor (110,000 RPM, up to 70 m/s)",
+        "Built-in hair oil dispenser",
+        "Detachable rear cover for cleaning",
+        "Five colors"
+      ],
+      "cons": [
+        "Attachments are not listed in the launch details, and the related Pocket had no diffuser (TechRadar)",
+        "The related Pocket measured about 79 dB (TechRadar)",
+        "Voltage may differ by version and region",
+        "Scented oil may not suit everyone"
+      ],
+      "compare": {
+        "title": "Pocket Cake or a full-size dryer?",
+        "headers": [
+          "",
+          "Dreame Pocket Cake",
+          "Full-size dryer"
+        ],
+        "rows": [
+          [
+            "Weight",
+            "About 300 g",
+            "Usually heavier"
+          ],
+          [
+            "Storage",
+            "Folds to phone size",
+            "Needs bag or drawer space"
+          ],
+          [
+            "Attachments",
+            "Not listed in the launch details",
+            "Usually includes a concentrator and often a diffuser"
+          ],
+          [
+            "Best for",
+            "Travel and small bags",
+            "Daily salon-style styling"
+          ]
+        ],
+        "takeaway": "Pick the Pocket Cake for travel and small spaces. Stay with a full-size dryer if you rely on a diffuser."
+      },
+      "howto": {
+        "title": "Use and care tips",
+        "steps": [
+          "Check the voltage label before you plug it in abroad.",
+          "Rough dry on a higher speed, then finish on a lower heat. The TechRadar reviewer liked the cycling mode on the related Pocket for the final finish.",
+          "Remove the rear cover now and then to clear dust from the intake.",
+          "If you use the oil dispenser, start with a small amount.",
+          "Store it folded in a bag or case so the hinge is protected."
+        ]
+      },
+      "checklist": [
+        "Check the voltage and plug type for every country where you will use it.",
+        "Confirm which attachments are in your box.",
+        "Dry towel-dried hair and time it against your current dryer.",
+        "Listen to the noise level at home.",
+        "Confirm the color and the version you are buying, because some retailers sell dual voltage versions."
+      ],
+      "faq": [
+        [
+          "Is it dual voltage?",
+          "The launch details do not say. A retail gift guide lists a dual voltage version, so check your own listing."
+        ],
+        [
+          "How fast is the motor?",
+          "Launch coverage lists 110,000 RPM and airflow up to 70 m/s."
+        ],
+        [
+          "Does it have a diffuser?",
+          "Not listed in the launch details. The related Dreame Pocket reviewed by TechRadar had no diffuser."
+        ],
+        [
+          "What colors does it come in?",
+          "Five: Tiramisu Brown, Peach Mochi Pink, Mint Puff Blue, Lemon Parfait Yellow and Grape Mousse Purple."
+        ]
+      ],
+      "sources": [
+        [
+          "Gizmochina: Dreame Pocket Cake launch",
+          "https://www.gizmochina.com/2026/05/11/dreame-pocket-p10-cake-hair-dryer-launched-specs-price/"
+        ],
+        [
+          "TechRadar: Dreame Pocket hair dryer review",
+          "https://www.techradar.com/home/hair-care/dreame-pocket-hair-dryer-review"
+        ],
+        [
+          "Fox: viral gifts of the year",
+          "https://www.fox5atlanta.com/news/gift-guide-viral-gifts"
+        ]
+      ],
+      "related": [
+        "shark-cryoglow",
+        "owala-freesip",
+        "shark-chillpill"
+      ]
+    },
+    {
+      "slug": "shark-chillpill",
+      "name": "Shark ChillPill 3-in-1 Cooling System",
+      "cat": "home",
+      "icon": "fan",
+      "badge": "trend",
+      "flash": null,
+      "deal": "",
+      "affiliate": "https://link.amazon/B05pWeXXX",
+      "short": "A fan, a cooling plate and a mist in one handheld device.",
+      "title": "Shark ChillPill Review: A 3-in-1 Personal Cooling System",
+      "metaDesc": "Fan, cooling plate and mist in one device. Battery life, noise, weight and the alternatives, based on a published expert review of the Shark ChillPill.",
+      "verdict": "TechRadar called it more powerful and versatile than any personal fan its reviewer had tested, with good battery life. It costs more than a basic fan and some accessories are sold separately. It makes most sense for people who struggle with heat. It is also a timely gift for anyone heading into summer in the Southern Hemisphere.",
+      "bestFor": "People who feel the heat and want fan, cooling plate and mist in one device.",
+      "skipIf": "You only want a basic fan or something that fits in a pocket.",
+      "specs": [
+        [
+          "Modes",
+          "Fan, InstaChill cooling plate and misting pod"
+        ],
+        [
+          "Fan speeds",
+          "10"
+        ],
+        [
+          "Battery (fan)",
+          "About 8 h 10 min at speed 5 (TechRadar test)"
+        ],
+        [
+          "Battery (cooling plate)",
+          "About 1 h 40 min (TechRadar test)"
+        ],
+        [
+          "Charging",
+          "USB-C. The fan can run while charging, the plate cannot"
+        ],
+        [
+          "Weight",
+          "About 350 g"
+        ],
+        [
+          "Length",
+          "112 mm"
+        ],
+        [
+          "Noise",
+          "About 43 dB lowest, 70.5 dB highest (TechRadar test)"
+        ],
+        [
+          "Extras",
+          "Straps, clips and a clamp are sold separately"
+        ]
+      ],
+      "review": [
+        "The ChillPill combines three kinds of cooling. A fan moves air, a metal InstaChill plate cools skin you press it against, and a misting pod uses a replaceable wick. The hinged body can be held in the hand or stood up on a desk. A dial sets ten speeds, and a small screen shows speed, battery and the attachment in use.",
+        "TechRadar's reviewer measured about 8 hours 10 minutes of fan use at speed 5, and about 1 hour 40 minutes for the cooling plate. Noise ranged from about 43 dB at the lowest speed to 70.5 dB at the highest, and the reviewer found it quiet enough to use as background noise while sleeping.",
+        "The downsides are price, paid accessories and size. At about 350 g and 112 mm long it fits most bags but not a pocket. TechRadar named two alternatives: the Dyson HushJet Mini, a fan only model at about $100, and the Shark FlexBreeze HydroGo, a desktop fan with misting.",
+        "A note on timing. Christmas falls in summer in the Southern Hemisphere, which makes cooling products a sensible gift for readers in places such as Australia, South Africa, Brazil and Madagascar."
+      ],
+      "pros": [
+        "Three cooling modes in one device",
+        "About eight hours of fan use in testing",
+        "Quiet at low speeds (about 43 dB)",
+        "USB-C charging, and the fan works while charging",
+        "Hinged body for handheld or desk use"
+      ],
+      "cons": [
+        "Expensive for a portable fan (TechRadar)",
+        "Straps, clips and a clamp cost extra",
+        "Not pocket-sized at about 350 g",
+        "Cooling plate lasts about 1 h 40 min and cannot run while charging"
+      ],
+      "compare": {
+        "title": "ChillPill or the alternatives?",
+        "headers": [
+          "",
+          "Shark ChillPill",
+          "Dyson HushJet Mini",
+          "Shark FlexBreeze HydroGo"
+        ],
+        "rows": [
+          [
+            "Type",
+            "Fan, cooling plate and mist",
+            "Fan only",
+            "Desktop fan with misting"
+          ],
+          [
+            "Cooling plate",
+            "Yes",
+            "No",
+            "Not mentioned"
+          ],
+          [
+            "Mist",
+            "Yes",
+            "No",
+            "Yes"
+          ],
+          [
+            "Reported price",
+            "Higher than a basic fan",
+            "About $100",
+            "Not stated"
+          ]
+        ],
+        "takeaway": "Pick the ChillPill if you want all three cooling methods. Pick a fan-only model if airflow is enough."
+      },
+      "howto": {
+        "title": "Get the most from it",
+        "steps": [
+          "Choose the mode: the fan for steady airflow, the InstaChill plate pressed against your skin for quick cooling, and the misting pod for an extra boost.",
+          "Start on a low speed to save battery and keep noise down. Speed 5 gave about eight hours in TechRadar's test.",
+          "Use the side switch to lock it so it does not turn on in a bag.",
+          "Charge it by USB-C. You can run the fan while it charges, but the cooling plate will not run.",
+          "Replace the wick in the misting pod when it wears out."
+        ]
+      },
+      "checklist": [
+        "Check that the size and weight suit your bag.",
+        "Try each of the three modes on day one.",
+        "Check what is in the box, since straps, clips and a clamp are extra.",
+        "Listen to the noise at the speed you plan to use.",
+        "Confirm the return window."
+      ],
+      "faq": [
+        [
+          "How long does the battery last?",
+          "TechRadar measured about 8 hours 10 minutes at speed 5, and about 1 hour 40 minutes for the cooling plate."
+        ],
+        [
+          "Is it loud?",
+          "About 43 dB on the lowest speed and 70.5 dB on the highest, according to TechRadar."
+        ],
+        [
+          "Can I use it while charging?",
+          "The fan can run while it charges. The cooling plate cannot."
+        ],
+        [
+          "Does it fit in a pocket?",
+          "No. It is about 350 g and 112 mm long, so it suits a bag."
+        ]
+      ],
+      "sources": [
+        [
+          "TechRadar: Shark ChillPill review",
+          "https://techradar.com/home/small-appliances/more-powerful-and-versatile-than-any-other-personal-fan-ive-tested-i-reviewed-sharks-3-in-1-portable-fan-and-have-never-experienced-so-many-different-kinds-of-cooling"
+        ],
+        [
+          "Fox: viral gifts of the year",
+          "https://www.fox5atlanta.com/news/gift-guide-viral-gifts"
+        ]
+      ],
+      "related": [
+        "lifx-mirror",
+        "owala-freesip",
+        "dreame-pocket-cake"
+      ]
+    },
+    {
+      "slug": "lifx-mirror",
+      "name": "LIFX Smart Mirror",
+      "cat": "home",
+      "icon": "mirror",
+      "badge": "new",
+      "flash": null,
+      "deal": "",
+      "affiliate": "https://link.amazon/B02RpvRR0",
+      "short": "A bathroom mirror with 1200 lumens, 16 million colors and built-in de-fog.",
+      "title": "LIFX Smart Mirror Review: Matter-Ready Color Mirror with De-Fog",
+      "metaDesc": "Brightness, color range, Matter support, de-fog and what to measure before you buy. A plain-English look at the LIFX Smart Mirror based on LIFX's specifications.",
+      "verdict": "A large smart mirror that works as a light source, a makeup mirror with adjustable whites and a smart-home controller. Setup is more involved than a normal mirror, so plan the install and measure your wall first.",
+      "bestFor": "Smart-home fans and makeup users who want adjustable white light in the bathroom.",
+      "skipIf": "You have no 2.4 GHz Wi-Fi network, cannot mount a mirror about 36 inches tall, or want to automate the de-fog.",
+      "specs": [
+        [
+          "Brightness",
+          "1200 lumens"
+        ],
+        [
+          "Color",
+          "16 million colors plus whites from 1500K to 9000K"
+        ],
+        [
+          "Color rendering",
+          "CRI 90"
+        ],
+        [
+          "Zones",
+          "50"
+        ],
+        [
+          "Size",
+          "22.1 x 36.1 in, 1.73 in deep"
+        ],
+        [
+          "Power",
+          "Plug-in (Type A) or hardwired"
+        ],
+        [
+          "Smart home",
+          "Matter certified; Wi-Fi and Thread, no hub needed"
+        ],
+        [
+          "Wi-Fi",
+          "2.4 GHz network required"
+        ],
+        [
+          "App",
+          "LIFX app for iOS 18.0+ or Android 8.1+"
+        ],
+        [
+          "Warranty",
+          "2 years"
+        ]
+      ],
+      "review": [
+        "LIFX lists 1200 lumens of light, 16 million colors and a white range from a warm 1500K to a daylight 9000K, with a color rendering index of 90. The light is spread across 50 zones, so the mirror can show themes and animated effects as well as plain white light.",
+        "It is Matter certified, uses Wi-Fi and Thread and needs no hub, according to LIFX. Through Matter it works with Apple Home, Alexa, Google Home and SmartThings. The company also introduced it as a Matter-ready mirror at CES 2026.",
+        "Practical features include Make-Up Check, which steps through white color temperatures, and De-Fog, which heats the glass to clear steam. De-Fog cannot be scheduled or automated, which is worth knowing if you hoped to set it on a timer.",
+        "Installation takes planning. The mirror is about 22 by 36 inches and 1.73 inches deep, it needs a 2.4 GHz Wi-Fi network, and it mounts vertically or horizontally. Hardwiring requires the mains power to be off."
+      ],
+      "pros": [
+        "1200 lumens with CRI 90",
+        "Whites from 1500K to 9000K plus 16 million colors",
+        "Matter certified, with Apple Home, Alexa, Google Home and SmartThings support",
+        "De-Fog clears steam from the glass",
+        "Four lighting modes and four physical buttons, three of them remappable"
+      ],
+      "cons": [
+        "Large, and it must be mounted",
+        "Needs a 2.4 GHz Wi-Fi network",
+        "De-Fog cannot be scheduled or automated",
+        "Hardwiring needs the mains turned off"
+      ],
+      "compare": {
+        "title": "LIFX Mirror or a basic lit mirror?",
+        "headers": [
+          "",
+          "LIFX Smart Mirror",
+          "Basic lit mirror"
+        ],
+        "rows": [
+          [
+            "Light color",
+            "Whites from 1500K to 9000K plus 16M colors",
+            "Usually fixed or limited"
+          ],
+          [
+            "Smart home",
+            "Matter and app control",
+            "Usually none"
+          ],
+          [
+            "De-fog",
+            "Built in",
+            "Usually none"
+          ],
+          [
+            "Setup",
+            "Mount, then plug in or hardwire",
+            "Mount"
+          ]
+        ],
+        "takeaway": "Choose the LIFX if adjustable light and smart-home control appeal to you. A basic lit mirror is simpler and cheaper to install."
+      },
+      "howto": {
+        "title": "Set it up",
+        "steps": [
+          "Choose plug-in (Type A plug) or hardwired. If you hardwire, switch off the mains first, and use a qualified electrician if you are unsure.",
+          "Mount it vertically with screws 10 inches apart, or horizontally with screws 14 inches apart.",
+          "Connect it to a 2.4 GHz Wi-Fi network with the LIFX app.",
+          "Use Make-Up Check to step through the white color temperatures and pick the one you like.",
+          "Remap the Power, Sun Cycle or FX buttons if you want them to control other Matter devices."
+        ]
+      },
+      "checklist": [
+        "Measure your wall. The mirror is about 22.1 by 36.1 inches and 1.73 inches deep.",
+        "Check that you have a 2.4 GHz Wi-Fi network.",
+        "Check that your phone runs iOS 18.0 or newer, or Android 8.1 or newer.",
+        "Decide between plug-in and hardwired installation.",
+        "Check the 2-year warranty terms."
+      ],
+      "faq": [
+        [
+          "Does it work with Apple Home, Alexa and Google Home?",
+          "LIFX lists support through Matter, including SmartThings."
+        ],
+        [
+          "Do I need a hub?",
+          "LIFX says no bridge or hub is required, because it uses Wi-Fi and Thread."
+        ],
+        [
+          "Can I schedule De-Fog?",
+          "No. LIFX says it cannot be scheduled or automated."
+        ],
+        [
+          "How bright is it?",
+          "1200 lumens, with 16 million colors and whites from 1500K to 9000K."
+        ]
+      ],
+      "sources": [
+        [
+          "LIFX: Smart Mirror product page",
+          "https://lifx.com/products/mirror"
+        ],
+        [
+          "MacRumors: LIFX Matter smart mirror at CES 2026",
+          "https://www.macrumors.com/2026/01/07/lifx-matter-smart-mirror/"
+        ]
+      ],
+      "related": [
+        "shark-chillpill",
+        "shark-cryoglow",
+        "clicks-power-keyboard"
+      ]
+    },
+    {
+      "slug": "owala-freesip",
+      "name": "Owala FreeSip Insulated Bottle",
+      "cat": "gifts",
+      "icon": "bottle",
+      "badge": "crowd",
+      "flash": null,
+      "deal": "",
+      "affiliate": "https://link.amazon/B06ClgAuE",
+      "short": "The insulated bottle with a straw sip and a wide swig.",
+      "title": "Owala FreeSip Review: An Insulated Bottle with a Sip-or-Swig Lid",
+      "metaDesc": "Insulation, lid design, sizes, care and the durability complaints some buyers report. A plain-English review of the Owala FreeSip based on the REI listing.",
+      "verdict": "A well-liked insulated bottle whose lid lets you sip through a built-in straw or tip it back and swig. It is an easy gift. A few reviewers report lid and paint problems after a couple of months, so keep the receipt and use the return window.",
+      "bestFor": "Commuters, students and gym-goers who want cold water all day.",
+      "skipIf": "You want hot drinks (the listing says not for hot liquids) or a fully dishwasher-safe bottle.",
+      "specs": [
+        [
+          "Sizes",
+          "24 fl oz listed at REI; a 32 fl oz size is also sold"
+        ],
+        [
+          "Material",
+          "18/8 stainless steel, triple-layer vacuum insulation, BPA free"
+        ],
+        [
+          "Cold retention",
+          "Up to 24 hours (REI listing)"
+        ],
+        [
+          "Hot drinks",
+          "Not for use with hot liquids"
+        ],
+        [
+          "Lid",
+          "Locking push-button lid, carry loop doubles as a lock"
+        ],
+        [
+          "Weight (24 oz)",
+          "13.4 oz"
+        ],
+        [
+          "Size (24 oz)",
+          "3 x 10.68 in"
+        ],
+        [
+          "Cleaning",
+          "Hand-wash the bottle; the lid is dishwasher-safe"
+        ],
+        [
+          "Warranty",
+          "Limited lifetime (maker)"
+        ]
+      ],
+      "review": [
+        "The FreeSip lid has two ways to drink. Held upright, you sip through a built-in straw. Tilted back, you swig from a wide opening. A push-button lid flips open and closes to keep the spout clean, and the carry loop doubles as a lock. The wide opening makes it easy to add ice and to clean.",
+        "REI's listing shows a 4.4-star average from 127 reviews, with 86 percent of reviewers recommending it. That is a small sample, so use it as a signal and not as proof.",
+        "Some reviewers report problems: a release button that popped off, a cap that came loose, paint that chipped after about two months, and spills when drinking from the open spout. One reviewer said the button can pop open if the bottle hangs from the carry loop. These are individual reports, but they are a reason to test the bottle early.",
+        "REI's listing is clear that the bottle is not for hot liquids, even though some reviewers kept tea warm for hours."
+      ],
+      "pros": [
+        "Sip through a straw or swig from a wide opening",
+        "Cold for up to 24 hours (REI listing)",
+        "Locking lid and carry loop",
+        "Wide opening for ice and cleaning",
+        "Limited lifetime warranty (maker)"
+      ],
+      "cons": [
+        "Not for hot drinks",
+        "The bottle needs hand-washing",
+        "Some reviewers report lid and paint durability problems",
+        "The button may open if the bottle hangs by its loop"
+      ],
+      "compare": {
+        "title": "24 oz or 32 oz?",
+        "headers": [
+          "",
+          "24 fl oz",
+          "32 fl oz"
+        ],
+        "rows": [
+          [
+            "Capacity",
+            "About 0.7 L",
+            "About 0.95 L"
+          ],
+          [
+            "Weight",
+            "13.4 oz",
+            "Check your listing"
+          ],
+          [
+            "Cup holder",
+            "Listed as cup holder friendly",
+            "Check your cup holder"
+          ],
+          [
+            "Best for",
+            "Commute, desk and gym bag",
+            "Long days and heavy drinkers"
+          ]
+        ],
+        "takeaway": "Take the 24 oz for portability. Take the 32 oz if you hate refilling."
+      },
+      "howto": {
+        "title": "Care and use",
+        "steps": [
+          "Wash the bottle by hand and put the lid in the dishwasher if you like. REI's listing says the lid is dishwasher-safe.",
+          "Fill the bottle with ice first, then water. The wide opening makes this easy.",
+          "Use the lock before you toss the bottle in a bag.",
+          "Keep hot liquids out, since the listing says it is not for hot drinks.",
+          "Rinse the straw path after sugary drinks."
+        ]
+      },
+      "checklist": [
+        "Test for leaks: fill it, lock the lid and turn it upside down over a sink for a minute.",
+        "Check that the push-button and lid close firmly.",
+        "Check that it fits your cup holder.",
+        "Use it for the first week and watch for paint chips.",
+        "Keep the receipt for the warranty."
+      ],
+      "faq": [
+        [
+          "Is it dishwasher safe?",
+          "Hand-wash the bottle. The lid is dishwasher-safe, according to REI's listing."
+        ],
+        [
+          "Can I put hot drinks in it?",
+          "The listing says it is not for use with hot liquids."
+        ],
+        [
+          "How long does it keep drinks cold?",
+          "Up to 24 hours, according to REI's listing."
+        ],
+        [
+          "What sizes does it come in?",
+          "REI's listing covers 24 fl oz, and retailers also sell a 32 fl oz size."
+        ]
+      ],
+      "sources": [
+        [
+          "REI: Owala FreeSip 24 fl oz listing",
+          "https://www.rei.com/product/207322/owala-freesip-vacuum-water-bottle-24-fl-oz?sku=2073220004"
+        ],
+        [
+          "Fox: viral gifts of the year",
+          "https://www.fox5atlanta.com/news/gift-guide-viral-gifts"
+        ]
+      ],
+      "related": [
+        "needoh-advent-calendar",
+        "shark-chillpill",
+        "dreame-pocket-cake"
+      ]
+    },
+    {
+      "slug": "needoh-advent-calendar",
+      "name": "NeeDoh Squishmas Advent Calendar",
+      "cat": "gifts",
+      "icon": "advent",
+      "badge": "limited",
+      "flash": {
+        "note": "Reported sold out online, so check delivery dates before you order."
+      },
+      "deal": "",
+      "affiliate": "https://link.amazon/B08p4GWQx",
+      "short": "24 mini squishy fidget toys, one door a day.",
+      "title": "NeeDoh Squishmas Advent Calendar: What Is Inside and Where to Buy",
+      "metaDesc": "What the 24-door NeeDoh advent calendar contains, why it is hard to find and how to buy safely this late in December.",
+      "verdict": "A fun countdown gift for kids who like fidget toys. Which? reported that it sold out online and is hard to find, so buy from a retailer you recognize and watch for inflated resale prices. If it arrives after December 1, treat it as a Christmas countdown from the day it lands, or as a set of stocking fillers.",
+      "bestFor": "Kids and teens who like squishy fidget toys.",
+      "skipIf": "You are buying for a very young child (the sources we read give no age, so check the packaging) or you would pay a large resale markup.",
+      "specs": [
+        [
+          "Doors",
+          "24"
+        ],
+        [
+          "Contents",
+          "Mini NeeDoh squishies, including Classic Globs, Nice Cubes, Gumdrops and special shapes"
+        ],
+        [
+          "Age guidance",
+          "Not stated in our sources, so check the packaging"
+        ],
+        [
+          "Availability",
+          "Reported sold out online (Which?)"
+        ]
+      ],
+      "review": [
+        "The calendar has 24 doors, each hiding a miniature version of one of NeeDoh's stress-relief toys. Which? lists Classic Globs, Nice Cubes, Gumdrops and some special-shaped squishies among them.",
+        "Which? reports that the calendar sold out quickly and will be hard to find, and advises acting fast. It also appears on Fox's 2026 list of viral gifts.",
+        "Buy carefully. Stick to retailers you recognize, check the seller name and the return policy, and be wary of marketplace listings priced far above shop prices.",
+        "If it arrives after December 1, you can start counting from the day it arrives, open several doors a day, or use the toys as stocking fillers."
+      ],
+      "pros": [
+        "24 small surprises across the countdown",
+        "Mini versions of popular NeeDoh textures",
+        "Easy to wrap and give"
+      ],
+      "cons": [
+        "Reported sold out and hard to find (Which?)",
+        "Resale prices on marketplaces can be much higher",
+        "Age guidance not stated in the sources we read"
+      ],
+      "compare": {
+        "title": "The calendar or individual NeeDoh toys?",
+        "headers": [
+          "",
+          "Squishmas calendar",
+          "Individual NeeDoh toys"
+        ],
+        "rows": [
+          [
+            "Surprise factor",
+            "24 small surprises",
+            "You choose each one"
+          ],
+          [
+            "Availability",
+            "Reported hard to find",
+            "Check store listings"
+          ],
+          [
+            "Best use",
+            "Countdown or stocking filler",
+            "Gift when the calendar is out of stock"
+          ]
+        ],
+        "takeaway": "If the calendar is sold out or marked up, a few individual toys make a similar gift."
+      },
+      "howto": {
+        "title": "Buy it safely",
+        "steps": [
+          "Pick a retailer you trust and check its return policy.",
+          "Check the delivery date against Christmas before you pay.",
+          "Check the packaging for age guidance and safety warnings.",
+          "Compare the price with the usual shop price, and skip listings that are far above it.",
+          "Wrap it, or present it as a countdown from the day it arrives."
+        ]
+      },
+      "checklist": [
+        "Check the delivery date against Christmas.",
+        "Check the seller name and the return policy.",
+        "Compare the price with shop prices from the brand's usual retailers.",
+        "Check the packaging for age guidance and choking-hazard warnings.",
+        "Keep the order confirmation in case of a problem."
+      ],
+      "faq": [
+        [
+          "How many toys are inside?",
+          "24, one behind each door."
+        ],
+        [
+          "What is inside?",
+          "Mini NeeDoh squishies, including Classic Globs, Nice Cubes, Gumdrops and special shapes, according to Which?."
+        ],
+        [
+          "Is it sold out?",
+          "Which? reported it sold out online and hard to find. Stock changes, so check retailers directly."
+        ],
+        [
+          "What age is it for?",
+          "The sources we read give no age. Check the packaging."
+        ]
+      ],
+      "sources": [
+        [
+          "Which?: where to buy NeeDoh advent calendars",
+          "https://www.which.co.uk/news/article/where-to-buy-needoh-squishy-advent-calendars-a3fyA9B0cJws"
+        ],
+        [
+          "Fox: viral gifts of the year",
+          "https://www.fox5atlanta.com/news/gift-guide-viral-gifts"
+        ]
+      ],
+      "related": [
+        "owala-freesip",
+        "dreame-pocket-cake",
+        "shark-chillpill"
+      ]
+    }
+  ]
+}
