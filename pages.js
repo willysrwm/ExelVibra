@@ -70,7 +70,7 @@ ${groups.map((g) => `<h2 class="sec">${esc(g[0])}</h2><p class="muted">${esc(g[1
 <h2 class="sec">Links to other sites</h2>
 <p>Many pages link to stores such as Amazon. When you click one of these links, you leave ExelVibra. The store and its partners may use cookies and similar tools under their own privacy policies. We may be told that a purchase was made through our link, but we do not receive your name or contact details.</p>
 <h2 class="sec">Analytics and newsletters</h2>
-<p>We do not currently use analytics tools or send newsletters. If we add them, we will update this page before we start collecting any information.</p>
+${config.gaId ? `<p>We use Google Analytics to count visits and see which pages are read. It uses cookies and collects data such as pages viewed, approximate location and device type. We do not use it to identify you. For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics cookies are not set. You can block them in your browser or with Google\u2019s opt-out add-on. We do not currently send newsletters.</p>` : `<p>We do not currently use analytics tools or send newsletters. If we add them, we will update this page before we start collecting any information.</p>`}
 <h2 class="sec">Changes</h2>
 <p>We may update this policy. The date at the top shows when it was last changed.</p>
 </div>`;
