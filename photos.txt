@@ -1,0 +1,14 @@
+# PHOTOS PRODUITS - ExelVibra
+# Une ligne par produit : nom-du-produit | code SiteStripe "Image" colle tel quel
+# Les lignes qui commencent par # sont ignorees. Une ligne vide apres le | = pas de photo (l'icone reste).
+# Dans Amazon : ouvrez la page du produit > barre SiteStripe > "Image" > choisissez la plus grande taille > copiez le code.
+# L'image reste hebergee chez Amazon (regle du programme : on ne copie pas les images).
+oura-ring-5 | 
+canon-g7x-mark-iii | 
+clicks-power-keyboard | 
+shark-cryoglow | 
+dreame-pocket-cake | 
+shark-chillpill | 
+lifx-mirror | 
+owala-freesip | 
+needoh-advent-calendar | 

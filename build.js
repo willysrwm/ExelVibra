@@ -26,6 +26,31 @@ const BADGE_EN = { new: "New", quality: "Standout quality", crowd: "Crowd favori
 const secLabel = (id) => (sections.find((s) => s.id === id) || {}).label || id;
 const bySlug = Object.fromEntries(products.map((p) => [p.slug, p]));
 
+// photos.txt : une ligne par produit  ->  slug | code SiteStripe "Image" (ou simple adresse https de l'image)
+// L'image reste chez Amazon (aucune copie hebergee ici), conformement aux regles du programme.
+const photosFile = path.join(root, "photos.txt");
+if (fs.existsSync(photosFile)) {
+  for (const line of fs.readFileSync(photosFile, "utf8").split(/\r?\n/)) {
+    if (!line.trim() || line.trim().startsWith("#")) continue;
+    const i = line.indexOf("|");
+    if (i < 0) continue;
+    const slug = line.slice(0, i).trim();
+    const code = line.slice(i + 1).trim();
+    if (!bySlug[slug] || !code) continue;
+    const imgs = [...code.matchAll(/<img\b[^>]*?\bsrc=["']([^"']+)["'][^>]*>/gi)].map((m) => m[1]);
+    // on ignore le pixel de suivi 1x1 (ir-na.amazon-adsystem.com / ir-*.amazon-adsystem.com/e/ir)
+    let url = imgs.find((u) => !/amazon-adsystem\.com\/e\/ir/i.test(u)) || (/^(https?:)?\/\//.test(code) ? code : "");
+    if (!url) continue;
+    url = url.replace(/&amp;/g, "&");
+    if (url.startsWith("//")) url = "https:" + url;
+    if (!/^https:\/\/[^\s"'<>]+$/.test(url)) continue;
+    bySlug[slug].image = url;
+    bySlug[slug].remoteImage = true;
+    if (!bySlug[slug].imageCredit) bySlug[slug].imageCredit = "Product image: Amazon";
+  }
+}
+const imgSrc = (p, prefix) => (p.remoteImage ? p.image : prefix + p.image);
+
 const FAVICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2310201C%27/%3E%3Crect x=%2720%27 y=%2720%27 width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%23F5B700%27 transform=%27rotate(45 32 32)%27/%3E%3C/svg%3E">';
 const FONTS = FAVICON + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">';
 
@@ -55,7 +80,7 @@ function card(p, prefix, opts = {}) {
   const note = opts.flash && p.flash ? `<p class="note">${esc(p.flash.note)}</p>` : `<p class="short">${esc(p.short)}</p>`;
   const deal = p.deal ? `<span class="deal">${esc(p.deal)}</span>` : "";
   return `<a class="card" href="${prefix}products/${p.slug}.html">
-<div class="thumb">${p.image ? `<img src="${prefix}${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="640" height="360">` : (ICONS[p.icon] || ICONS.ring)}<span class="badge ${p.badge}" data-i18n="${BADGE_KEY[p.badge]}">${BADGE_EN[p.badge]}</span>${deal}</div>
+<div class="thumb">${p.image ? `<img src="${esc(imgSrc(p, prefix))}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="640" height="360" referrerpolicy="no-referrer-when-downgrade">` : (ICONS[p.icon] || ICONS.ring)}<span class="badge ${p.badge}" data-i18n="${BADGE_KEY[p.badge]}">${BADGE_EN[p.badge]}</span>${deal}</div>
 <div class="cbody"><span class="cat" data-i18n="${(sections.find((s) => s.id === p.cat) || {}).key}">${esc(secLabel(p.cat))}</span><h3>${esc(p.name)}</h3>${note}<span class="more" data-i18n="read">Read the full review</span></div></a>`;
 }
 
@@ -146,7 +171,7 @@ ${header("../")}
 <div class="meta"><span class="badge ${p.badge}" data-i18n="${BADGE_KEY[p.badge]}">${BADGE_EN[p.badge]}</span><span><span data-i18n="updated">Last updated</span> ${esc(config.updatedLabel)}</span></div>
 <p class="disc-note" data-i18n="discShort">We may earn a commission if you buy through links on this page, at no extra cost to you.</p>
 <p class="en-note" hidden data-i18n="enOnly">Article text is in English.</p>
-${p.image ? `<figure class="hero-img"><img src="../${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" width="1200" height="675">${p.imageCredit ? `<figcaption>${esc(p.imageCredit)}</figcaption>` : ""}</figure>` : ""}
+${p.image ? `<figure class="hero-img"><img src="${esc(imgSrc(p, "../"))}" alt="${esc(p.imageAlt || p.name)}" width="1200" height="675">${p.imageCredit ? `<figcaption>${esc(p.imageCredit)}</figcaption>` : ""}</figure>` : ""}
 
 <div class="verdict"><h2 data-i18n="verdict">Quick verdict</h2><p class="text">${esc(p.verdict)}</p>
 <div class="fit"><div class="yes"><strong data-i18n="forwho">Best for</strong>${esc(p.bestFor)}</div><div class="no"><strong data-i18n="skip">Skip it if</strong>${esc(p.skipIf)}</div></div>

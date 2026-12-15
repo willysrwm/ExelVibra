@@ -6,3 +6,5 @@ EXELVIBRA - site d'affiliation statique
 4. Deploiement : glissez le dossier dans Vercel (ou Cloudflare Pages, Netlify). Aucun build n'est requis, les .html sont deja generes.
 5. Ajouter un produit : copiez un bloc dans products.json, changez le slug, puis relancez node build.js.
 Derniere mise a jour : 2026-12-14 (declenchement de la mise en ligne Vercel)
+
+6. Photos : remplissez photos.txt (une ligne par produit, code SiteStripe "Image"), puis relancez node build.js.
