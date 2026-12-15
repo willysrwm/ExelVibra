@@ -3,12 +3,12 @@
 # Les lignes qui commencent par # sont ignorees. Une ligne vide apres le | = pas de photo (l'icone reste).
 # Dans Amazon : ouvrez la page du produit > barre SiteStripe > "Image" > choisissez la plus grande taille > copiez le code.
 # L'image reste hebergee chez Amazon (regle du programme : on ne copie pas les images).
-oura-ring-5 | 
-canon-g7x-mark-iii | 
-clicks-power-keyboard | 
-shark-cryoglow | 
-dreame-pocket-cake | 
-shark-chillpill | 
-lifx-mirror | 
-owala-freesip | 
-needoh-advent-calendar | 
+owala-freesip | https://m.media-amazon.com/images/I/61Ja4YgXUWL._AC_SL1500_.jpg
+needoh-advent-calendar | https://m.media-amazon.com/images/I/81I08gnesHL._AC_SL1500_.jpg
+oura-ring-5 | https://m.media-amazon.com/images/I/612D0Ayd%2B1L._AC_SL1500_.jpg
+clicks-power-keyboard | https://m.media-amazon.com/images/I/61ll4KDklvL._AC_SL1500_.jpg
+canon-g7x-mark-iii | https://m.media-amazon.com/images/I/61clJx%2Bw38L._AC_SL1500_.jpg
+shark-cryoglow | https://m.media-amazon.com/images/I/61ChMEW6S9L._AC_SL1500_.jpg
+dreame-pocket-cake | https://m.media-amazon.com/images/I/71J%2BlP1P4%2BL._AC_SL1500_.jpg
+shark-chillpill | https://m.media-amazon.com/images/I/71Q3BvQhqhL._AC_SL1500_.jpg
+lifx-mirror | https://m.media-amazon.com/images/I/81cuVWu-lfL._AC_SL1500_.jpg
