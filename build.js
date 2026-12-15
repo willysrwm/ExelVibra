@@ -114,7 +114,7 @@ ${header("")}
 <div class="actions"><a class="btn primary" href="#flash" data-i18n="cta1">See flash picks</a><a class="btn ghost" href="#how" data-i18n="how">How we choose</a></div>
 <span class="xmas" id="xmas" hidden></span>
 </div>
-<div class="stage" aria-hidden="true"><div class="tile t1">${ICONS.ring}</div><div class="tile t2">${ICONS.fan}</div><div class="tile t3">${ICONS.camera}</div><div class="tile t4">${ICONS.bottle}</div></div></div>
+<div class="stage">${[["t1","oura-ring-5","ring"],["t2","shark-chillpill","fan"],["t3","canon-g7x-mark-iii","camera"],["t4","owala-freesip","bottle"]].map(([c,slug,ic]) => { const q = bySlug[slug]; return q && q.image ? `<a class="tile ${c} ph" href="products/${slug}.html" aria-label="${esc(q.name)}"><img src="${esc(imgSrc(q, ""))}" alt="${esc(q.name)}" width="300" height="300" referrerpolicy="no-referrer-when-downgrade"></a>` : `<div class="tile ${c}" aria-hidden="true">${ICONS[ic]}</div>`; }).join("")}</div></div>
 <div class="chips">${chips}</div>
 <section id="flash"><div class="head"><h2 data-i18n="secFlash">Flash &amp; Fresh</h2><p data-i18n="secFlashSub">New arrivals, standout quality and limited stock. Check the store for today's price.</p></div>
 <div class="grid">${flash.map((p) => card(p, "", { flash: true })).join("")}</div></section>

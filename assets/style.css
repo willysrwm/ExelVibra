@@ -229,3 +229,7 @@ figure.hero-img figcaption { font-size: 0.8rem; color: var(--muted); padding: 8p
 .gitem p { color: var(--muted); font-size: 0.95rem; }
 .gact { display: flex; flex-wrap: wrap; gap: 10px; }
 .gact .btn { padding: 10px 16px; min-height: 44px; }
+
+.stage .tile.ph { background: #fff; overflow: hidden; padding: 0; transition: box-shadow .2s ease; }
+.stage .tile.ph img { width: 100%; height: 100%; object-fit: contain; padding: 10px; display: block; }
+.stage .tile.ph:hover, .stage .tile.ph:focus-visible { box-shadow: 0 22px 44px -18px rgba(16, 32, 28, 0.6); outline: 2px solid var(--accent); }
