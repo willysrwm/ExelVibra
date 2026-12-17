@@ -18,6 +18,8 @@ ${asOf}
 <p class="disc-note">We may earn a commission if you buy through links on this page, at no extra cost to you. <a href="affiliate-disclosure.html">Read our affiliate disclosure</a>.</p>
 <div class="prose"><p>Every pick below has its own review with specs, pros and cons, and the sources we used. We do not show prices because they change often. Open the store page to see today's price and delivery date.</p></div>
 ${groups.map((g) => `<h2 class="sec">${esc(g[0])}</h2><p class="muted">${esc(g[1])}</p><ul class="glist">${g[2].map((s) => bySlug[s]).filter(Boolean).map(item).join("")}</ul>`).join("")}
+<h2 class="sec">More guides</h2>
+<ul><li><a href="best-tech-gifts-2026.html">Best tech gifts for Christmas 2026</a></li><li><a href="oura-ring-5-vs-oura-ring-4.html">Oura Ring 5 vs Oura Ring 4: what changed</a></li></ul>
 <h2 class="sec">Before you order</h2>
 <ul class="check">
 <li>Check the delivery date against Christmas. Some items, such as the NeeDoh advent calendar, were reported hard to find.</li>
@@ -118,6 +120,93 @@ ${config.gaId ? `<p>We use Google Analytics to count visits and see which pages 
 <p>See also our <a href="editorial-policy.html">editorial policy</a> and our <a href="affiliate-disclosure.html">affiliate disclosure</a>.</p>
 </div>`;
 
+  // ---------- Guides: Oura Ring 5 vs Ring 4, best tech gifts ----------
+  const tbl = (head, rows, cls) => `<div class="scroll"><table class="${cls}"><thead><tr>${head.map((h) => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const srcList = (s) => `<div class="sources" style="margin-top:32px"><strong>Sources</strong><ul>${s.map((x) => `<li><a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a></li>`).join("")}</ul></div>`;
+  const faqBlock = (f) => `<h2 class="sec">Frequently asked questions</h2>${f.map((q) => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}`;
+  const faqLd = (f) => ({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: f.map((q) => ({ "@type": "Question", name: q[0], acceptedAnswer: { "@type": "Answer", text: q[1] } })) });
+  const buy = (slug, label) => `<a class="btn primary" href="${esc(bySlug[slug].affiliate)}" data-aff="${slug}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
+
+  const ouraFaq = [
+    ["Is the Oura Ring 5 worth upgrading to from the Ring 4?", "Usually not. The Ring 5 is smaller, lighter and has a slightly longer battery rating, but most of the 2026 software features reach the Ring 4 as well. Upgrade if size and comfort matter to you."],
+    ["Do both rings need a membership?", "Yes. Both need a paid Oura membership to unlock all features. Tom's Guide lists it at $5.99 a month, and Engadget reports about $6 a month. Check Oura's site for current terms."],
+    ["Will my Ring 4 charger work with the Ring 5?", "No. The5KRunner reports that Ring 4 chargers and cases do not fit the Ring 5, which has its own size-specific USB-C charger. A charging case with wireless charging is sold separately."],
+    ["Which Ring 5 sizes are available?", "Tom's Guide lists sizes 6 to 13 for the Ring 5 and 4 to 15 for the Ring 4. If you are outside the Ring 5 range, check the Ring 4. Oura recommends a sizing kit."]
+  ];
+  const ouraBody = `<h1>Oura Ring 5 vs Oura Ring 4: what changed and who should upgrade</h1>${asOf}
+<p class="disc-note">We may earn a commission if you buy through links on this page, at no extra cost to you. <a href="affiliate-disclosure.html">Read our affiliate disclosure</a>.</p>
+<div class="prose">
+<div class="verdict"><h2>Quick answer</h2><p class="text">The Oura Ring 5 is the smaller ring: about 40% smaller than the Ring 4 by Oura's own measure. The sensors are the same type, the membership is the same, and most 2026 software features also reach the Ring 4. Buy the Ring 5 if size and comfort matter. Keep your Ring 4 if you are happy with it.</p></div>
+<h2 class="sec">Ring 5 vs Ring 4 at a glance</h2>
+${tbl(["", "Oura Ring 4", "Oura Ring 5"], [
+  ["Width", "7.90 mm", "6.09 mm"],
+  ["Thickness", "2.88 mm", "2.28 mm"],
+  ["Weight", "3.3 to 5.2 g", "2 to 2.69 g"],
+  ["Ring sizes", "4 to 15", "6 to 13"],
+  ["Battery (Oura rating)", "Up to 8 days", "Up to 9 days"],
+  ["Light paths per reading", "Up to 18", "12 stronger paths"],
+  ["Sensor set", "Heart rate and SpO2, skin temperature, accelerometer", "The same set"],
+  ["Water resistance", "100 m (The5KRunner)", "IP68, waterproof to 100 m"],
+  ["Body", "Titanium", "Titanium with a tougher scratch-resistant coating"],
+  ["Finishes", "Six", "Six"],
+  ["Charging", "Ring 4 charger and case", "Own size-specific USB-C charger; optional wireless charging case, sold separately"],
+  ["Membership", "Required for all features", "Required for all features"]], "cmp")}
+<p class="muted">Sources: Tom's Guide, The5KRunner, Oura. Battery numbers are Oura's ratings. Tom's Guide found 5 to 6 days on its Ring 4 in use, and Engadget's reviewer saw a low-battery warning after about nine days on the Ring 5. Accuracy claims are Oura's own until independent tests confirm them.</p>
+<h2 class="sec">What is actually new</h2>
+<ul>
+<li><strong>Size and weight.</strong> This is the main change. The ring is narrower, thinner and lighter.</li>
+<li><strong>Battery.</strong> A slightly longer rating, 6 to 9 days against 5 to 8 for the Ring 4 (The5KRunner).</li>
+<li><strong>Sensors.</strong> The same sensor types in a new layout, with larger low-profile domes and stronger LEDs. Oura says this helps across finger types and skin tones.</li>
+<li><strong>Durability.</strong> A tougher coating on the titanium body.</li>
+<li><strong>Charging.</strong> A new charger, so Ring 4 chargers do not fit. A wireless charging case is optional.</li>
+</ul>
+<h2 class="sec">What is the same</h2>
+<p>Sleep, activity, heart rate, readiness and stress tracking, the three-tab app, and the paid membership. According to The5KRunner, most 2026 software features, such as Health Radar, Blood Pressure Signals, Live Activity Tracking and Locate, also reach the Ring 4. Tom's Guide lists the same rollout for the Gen3 and Ring 4 rings.</p>
+<h2 class="sec">Who should buy which</h2>
+${tbl(["You are", "Our take"], [
+  ["A Ring 4 owner", "Usually keep it. Upgrade only if the size, the comfort, the extra battery or the activity detection matters to you."],
+  ["A Gen3 owner", "The case for upgrading is stronger. A discounted Ring 4 may be the better buy."],
+  ["A first-time buyer", "The Ring 5 if the budget allows, mainly for size and comfort. The Ring 4 is the value pick if it is discounted enough."],
+  ["Outside size 6 to 13", "Check the Ring 4, which covers sizes 4 to 15."]], "cmp")}
+<p class="muted">The upgrade advice follows The5KRunner's verdict, which we find reasonable.</p>
+<h2 class="sec">Before you buy</h2>
+<ul class="check">
+<li>Order a sizing kit. Your finger size can change.</li>
+<li>Budget for the membership, which is a recurring cost.</li>
+<li>Check the price and the finish, since some finishes cost more.</li>
+<li>Check the return policy and the delivery date.</li>
+</ul>
+<div class="actions" style="margin-top:20px">${buy("oura-ring-5", "Check the Oura Ring 5 price")}<a class="btn ghost" href="products/oura-ring-5.html">Read our Oura Ring 5 review</a></div>
+${faqBlock(ouraFaq)}
+${srcList([["Tom's Guide: Oura Ring 5 vs Oura Ring 4", "https://www.tomsguide.com/wellness/smart-rings/oura-ring-5-vs-oura-ring-4-whats-changed-for-the-worlds-smallest-smart-ring"], ["The5KRunner: Oura Ring 5 vs Ring 4", "https://the5krunner.com/2026/05/28/oura-ring-5-vs-ring-4-worth-it-review-opinion/"], ["Oura: Introducing Oura Ring 5", "https://ouraring.com/blog/introducing-oura-ring-5/"], ["Engadget: Oura Ring 5 review", "https://engadget.com/2201675/oura-ring-5-review"]])}
+</div>`;
+
+  const T = ["oura-ring-5", "canon-g7x-mark-iii", "clicks-power-keyboard"].map((s) => bySlug[s]);
+  const techFaq = [
+    ["Does the Oura Ring 5 need a subscription?", "Engadget reports that unlocking all features requires a paid membership, about $6 a month or $70 a year at launch. Check Oura's site for current terms."],
+    ["Will the Clicks Power Keyboard work with any phone?", "No. It attaches magnetically and needs a phone or case with MagSafe or Qi2 magnets."],
+    ["Is the Canon PowerShot G7 X Mark III good for vlogging?", "It has a 3.5 mm microphone input, 4K video and a tilting touchscreen. It has no viewfinder, and Canon rates the battery at about 265 shots, so it suits short vlogs more than all-day shoots."],
+    ["Which of these three is the easiest gift?", "The Clicks Power Keyboard and the Canon camera need a compatible phone or a clear use. The Oura Ring needs the right ring size, so order a sizing kit first."]
+  ];
+  const techBody = `<h1>Best tech gifts for Christmas 2026: 3 picks and who they suit</h1>${asOf}
+<p class="disc-note">We may earn a commission if you buy through links on this page, at no extra cost to you. <a href="affiliate-disclosure.html">Read our affiliate disclosure</a>.</p>
+<div class="prose">
+<div class="verdict"><h2>Quick answer</h2><p class="text">For someone who wants a smart ring that is less bulky, pick the Oura Ring 5. For travelers and vloggers, pick the Canon PowerShot G7 X Mark III. For people who type a lot on their phone, pick the Clicks Power Keyboard. Each pick has a clear drawback, listed below, so you can match it to the person.</p></div>
+<h2 class="sec">The three picks side by side</h2>
+${tbl(["Gift", "Best for", "Watch out for"], T.map((p) => [p.name, p.bestFor, p.skipIf]), "cmp")}
+${T.map((p) => `<h2 class="sec"><a href="products/${p.slug}.html">${esc(p.name)}</a></h2><p>${esc(p.short)}</p><div class="fit"><div class="yes"><strong>Strengths</strong>${esc(p.pros.slice(0, 3).join("; "))}.</div><div class="no"><strong>Drawbacks</strong>${esc(p.cons.slice(0, 3).join("; "))}.</div></div><div class="actions" style="margin-top:14px">${buy(p.slug, "Check price")}<a class="btn ghost" href="products/${p.slug}.html">Read the review</a></div>`).join("")}
+<h2 class="sec">How to choose</h2>
+<ul class="check">
+<li>Match the gift to a habit the person already has: texting, travel photos or sleep tracking.</li>
+<li>Check compatibility first. The Clicks keyboard needs MagSafe or Qi2 magnets.</li>
+<li>Check recurring costs. The Oura Ring needs a paid membership.</li>
+<li>Check the delivery date against Christmas and the return policy.</li>
+</ul>
+<p>See the full list in our <a href="guides.html">Christmas 2026 gift guide</a>. If you are considering the Oura Ring, read our <a href="oura-ring-5-vs-oura-ring-4.html">Oura Ring 5 vs Ring 4 comparison</a>.</p>
+${faqBlock(techFaq)}
+${srcList([["Oura: Introducing Oura Ring 5", "https://ouraring.com/blog/introducing-oura-ring-5/"], ["Engadget: Oura Ring 5 review", "https://engadget.com/2201675/oura-ring-5-review"], ["Canon Europe: PowerShot G7 X Mark III specifications", "https://www.canon-europe.com/cameras/powershot-g7-x-mark-iii/specifications/"], ["TechCrunch: Clicks Power Keyboard launch", "https://techcrunch.com/2026/01/02/clicks-debuts-its-own-take-on-the-blackberry-smartphone-plus-a-79-snap-on-mobile-keyboard/"], ["TechRadar: Clicks Power Keyboard", "https://www.techradar.com/phones/phone-accessories/the-new-clicks-power-keyboard-can-turn-your-phone-into-a-blackberry-and-it-doubles-as-a-wireless-charger-too"]])}
+</div>`;
+
   // ---------- 404 ----------
   const notFound = `<h1>Page not found</h1>
 <div class="prose"><p>The page you are looking for does not exist or has moved.</p></div>
@@ -130,6 +219,8 @@ ${config.gaId ? `<p>We use Google Analytics to count visits and see which pages 
     { file: "privacy.html", title: "Privacy policy | ExelVibra", desc: "What information ExelVibra collects, how your language choice is stored, and how third-party links and hosting work.", body: privacy },
     { file: "terms.html", title: "Terms of use | ExelVibra", desc: "The terms for using ExelVibra, including information-only content, third-party stores and trademarks.", body: terms },
     { file: "about.html", title: "About ExelVibra", desc: "ExelVibra is an independent publisher that explains trending products in plain words.", body: about },
+    { file: "oura-ring-5-vs-oura-ring-4.html", title: "Oura Ring 5 vs Oura Ring 4: what changed | ExelVibra", desc: "Size, battery, sensors, charging and membership compared, with who should upgrade and who should keep the Ring 4.", body: ouraBody, ld: faqLd(ouraFaq) },
+    { file: "best-tech-gifts-2026.html", title: "Best tech gifts for Christmas 2026 | ExelVibra", desc: "Three tech gift picks for Christmas 2026, with who each suits, drawbacks and what to check before you buy.", body: techBody, ld: faqLd(techFaq) },
     { file: "contact.html", title: "Contact | ExelVibra", desc: "How to contact ExelVibra for a correction, a product suggestion or a partnership request.", body: contact },
     { file: "404.html", title: "Page not found | ExelVibra", desc: "This page does not exist.", body: notFound, noindex: true }
   ];

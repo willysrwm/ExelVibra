@@ -247,7 +247,7 @@ function shell(pg) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(pg.title)}</title>
 <meta name="description" content="${esc(pg.desc)}">
-${pg.noindex ? '<meta name="robots" content="noindex">' : ""}${url}
+${pg.noindex ? '<meta name="robots" content="noindex">' : ""}${url}${pg.ld ? `<script type="application/ld+json">${JSON.stringify(pg.ld)}</script>` : ""}
 ${FONTS}
 <link rel="stylesheet" href="${P}assets/style.css">
 </head><body>
