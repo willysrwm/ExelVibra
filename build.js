@@ -53,7 +53,8 @@ const imgSrc = (p, prefix) => (p.remoteImage ? p.image : prefix + p.image);
 
 const FAVICON = '<link rel="icon" type="image/png" href="/assets/favicon.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">';
 const GA = config.gaId && /^G-[A-Z0-9]{6,}$/.test(config.gaId) ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('js',new Date());gtag('config','${config.gaId}');</script><script async src="https://www.googletagmanager.com/gtag/js?id=${config.gaId}"></script>` : "";
-const FONTS = GA + FAVICON + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">';
+const OG = base ? `<meta property="og:image" content="${base}/assets/share.png"><meta property="og:site_name" content="ExelVibra"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1450C8">` : "";
+const FONTS = GA + FAVICON + OG + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">';
 
 function langSelect() {
   return `<label class="lang" for="lang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg>
@@ -92,6 +93,7 @@ const SLIDES = [
   { cat: "gifts", head: "Easy gifts and stocking fillers", items: ["owala-freesip", "needoh-advent-calendar"] }
 ];
 
+const orgLd = { "@context": "https://schema.org", "@graph": [ { "@type": "Organization", name: "ExelVibra", url: base + "/", logo: base + "/assets/logo-512.png", email: "genius.biz.company@gmail.com" }, { "@type": "WebSite", name: "ExelVibra", url: base + "/" } ] };
 // ---------- Home ----------
 function buildHome() {
   const flash = products.filter((p) => p.flash);
@@ -111,6 +113,7 @@ ${base ? `<link rel="canonical" href="${base}/">` : ""}
 <meta property="og:title" content="ExelVibra | Trending products worth buying"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website">
 ${FONTS}
 <link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">${JSON.stringify(orgLd)}</script>
 </head><body>
 <div class="wrap">
 ${header("")}
@@ -163,7 +166,7 @@ function buildArticle(p) {
   };
   const articleLd = {
     "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.metaDesc,
-    dateModified: config.updated, author: { "@type": "Organization", name: "ExelVibra" }
+    dateModified: config.updated, author: { "@type": "Organization", name: "ExelVibra", url: base + "/" }, publisher: { "@type": "Organization", name: "ExelVibra", logo: { "@type": "ImageObject", url: base + "/assets/logo-512.png" } }
   };
   return `<!doctype html>
 <html lang="en"><head>
@@ -183,6 +186,7 @@ ${header("../")}
 <p class="crumbs"><a href="../index.html" data-i18n="back">All picks</a> / <span data-i18n="${(sections.find((s) => s.id === p.cat) || {}).key}">${esc(secLabel(p.cat))}</span></p>
 <h1>${esc(p.title)}</h1>
 <div class="meta"><span class="badge ${p.badge}" data-i18n="${BADGE_KEY[p.badge]}">${BADGE_EN[p.badge]}</span><span><span data-i18n="updated">Last updated</span> ${esc(config.updatedLabel)}</span></div>
+<p class="byline">By the ExelVibra editorial team. <a href="../editorial-policy.html">How we review</a> &middot; <a href="../contact.html">Report a correction</a></p>
 <p class="disc-note" data-i18n="discShort">We may earn a commission if you buy through links on this page, at no extra cost to you.</p>
 <p class="en-note" hidden data-i18n="enOnly">Article text is in English.</p>
 ${p.image ? `<figure class="hero-img"><img src="${esc(imgSrc(p, "../"))}" alt="${esc(p.imageAlt || p.name)}" width="1200" height="675">${p.imageCredit ? `<figcaption>${esc(p.imageCredit)}</figcaption>` : ""}</figure>` : ""}

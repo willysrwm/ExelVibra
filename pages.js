@@ -101,6 +101,8 @@ ${config.gaId ? `<p>We use Google Analytics to count visits and see which pages 
 <p>Short reviews and comparisons, step-by-step setup tips, checklists to use before you buy, and gift guides for the busy seasons. Each article names its sources.</p>
 <h2 class="sec">How we work</h2>
 <p>Read our <a href="editorial-policy.html">editorial policy</a> to see how we choose products and what we do not claim. Read our <a href="affiliate-disclosure.html">affiliate disclosure</a> to see how the site earns money.</p>
+<h2 class="sec">Who is behind it</h2>
+<p>ExelVibra is written by an independent editorial team. We do not sell products ourselves. To correct a mistake or suggest a product, write to <a href="contact.html">our contact page</a>.</p>
 <h2 class="sec">Languages</h2>
 <p>The menu at the top of every page changes the language of the site's navigation and labels. Article text is written in English.</p>
 </div>`;
