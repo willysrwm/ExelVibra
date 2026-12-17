@@ -51,7 +51,7 @@ if (fs.existsSync(photosFile)) {
 }
 const imgSrc = (p, prefix) => (p.remoteImage ? p.image : prefix + p.image);
 
-const FAVICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2310201C%27/%3E%3Crect x=%2720%27 y=%2720%27 width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%23F5B700%27 transform=%27rotate(45 32 32)%27/%3E%3C/svg%3E">';
+const FAVICON = '<link rel="icon" type="image/png" href="/assets/favicon.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">';
 const GA = config.gaId && /^G-[A-Z0-9]{6,}$/.test(config.gaId) ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('js',new Date());gtag('config','${config.gaId}');</script><script async src="https://www.googletagmanager.com/gtag/js?id=${config.gaId}"></script>` : "";
 const FONTS = GA + FAVICON + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">';
 
@@ -61,7 +61,7 @@ function langSelect() {
 }
 
 function header(prefix) {
-  return `<header class="top"><a class="logo" href="${prefix}index.html"><i aria-hidden="true"></i>ExelVibra</a>
+  return `<header class="top"><a class="logo" href="${prefix}index.html"><img src="${prefix}assets/logo.png" alt="" width="40" height="40">ExelVibra</a>
 <nav class="main" aria-label="Main"><a href="${prefix}index.html#flash" data-i18n="secFlash">Flash &amp; Fresh</a><a href="${prefix}index.html#how" data-i18n="how">How we choose</a><a href="${prefix}guides.html">Guides</a><a href="${prefix}affiliate-disclosure.html" data-i18n="disc">Affiliate disclosure</a></nav>
 ${langSelect()}</header>`;
 }
@@ -70,7 +70,7 @@ function footer(prefix = "") {
   const links = [
     ["Home", "index.html"], ["Guides", "guides.html"], ["Editorial policy", "editorial-policy.html"],
     ["Affiliate disclosure", "affiliate-disclosure.html"], ["Privacy policy", "privacy.html"],
-    ["Terms", "terms.html"], ["About", "about.html"]
+    ["Terms", "terms.html"], ["About", "about.html"], ["Contact", "contact.html"]
   ];
   return `<footer><nav class="flinks" aria-label="Footer">${links.map((l) => `<a href="${prefix}${l[1]}">${l[0]}</a>`).join("")}</nav>
 <p class="amz">As an Amazon Associate I earn from qualifying purchases.</p>
@@ -84,6 +84,13 @@ function card(p, prefix, opts = {}) {
 <div class="thumb">${p.image ? `<img src="${esc(imgSrc(p, prefix))}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="640" height="360" referrerpolicy="no-referrer-when-downgrade">` : (ICONS[p.icon] || ICONS.ring)}<span class="badge ${p.badge}" data-i18n="${BADGE_KEY[p.badge]}">${BADGE_EN[p.badge]}</span>${deal}</div>
 <div class="cbody"><span class="cat" data-i18n="${(sections.find((s) => s.id === p.cat) || {}).key}">${esc(secLabel(p.cat))}</span><h3>${esc(p.name)}</h3>${note}<span class="more" data-i18n="read">Read the full review</span></div></a>`;
 }
+
+const SLIDES = [
+  { cat: "tech", head: "Gadgets that earn their place", items: ["oura-ring-5", "canon-g7x-mark-iii", "clicks-power-keyboard"] },
+  { cat: "beauty", head: "Self-care you can do at home", items: ["shark-cryoglow", "dreame-pocket-cake"] },
+  { cat: "home", head: "Small upgrades for every day", items: ["shark-chillpill", "lifx-mirror"] },
+  { cat: "gifts", head: "Easy gifts and stocking fillers", items: ["owala-freesip", "needoh-advent-calendar"] }
+];
 
 // ---------- Home ----------
 function buildHome() {
@@ -108,14 +115,20 @@ ${FONTS}
 <div class="wrap">
 ${header("")}
 <main>
-<div class="hero"><div>
+<section class="carousel" aria-roledescription="carousel" aria-label="Featured picks">
+<div class="track" id="track" tabindex="0">
+<div class="slide" role="group" aria-roledescription="slide" aria-label="1 of ${SLIDES.length + 1}"><div class="hero"><div>
 <span class="eyebrow" data-i18n="eyebrow">Christmas 2026 picks</span>
 <h1 data-i18n="h1">Find what everyone is buying next.</h1>
 <p class="sub" data-i18n="sub">Trending products explained in plain words, with honest pros and cons and links to the best places to buy.</p>
 <div class="actions"><a class="btn primary" href="#flash" data-i18n="cta1">See flash picks</a><a class="btn ghost" href="#how" data-i18n="how">How we choose</a></div>
 <span class="xmas" id="xmas" hidden></span>
 </div>
-<div class="stage">${[["t1","oura-ring-5","ring"],["t2","shark-chillpill","fan"],["t3","canon-g7x-mark-iii","camera"],["t4","owala-freesip","bottle"]].map(([c,slug,ic]) => { const q = bySlug[slug]; return q && q.image ? `<a class="tile ${c} ph" href="products/${slug}.html" aria-label="${esc(q.name)}"><img src="${esc(imgSrc(q, ""))}" alt="${esc(q.name)}" width="300" height="300" referrerpolicy="no-referrer-when-downgrade"></a>` : `<div class="tile ${c}" aria-hidden="true">${ICONS[ic]}</div>`; }).join("")}</div></div>
+<div class="stage">${[["t1","oura-ring-5","ring"],["t2","shark-chillpill","fan"],["t3","canon-g7x-mark-iii","camera"],["t4","owala-freesip","bottle"]].map(([c,slug,ic]) => { const q = bySlug[slug]; return q && q.image ? `<a class="tile ${c} ph" href="products/${slug}.html" aria-label="${esc(q.name)}"><img src="${esc(imgSrc(q, ""))}" alt="${esc(q.name)}" width="300" height="300" referrerpolicy="no-referrer-when-downgrade"></a>` : `<div class="tile ${c}" aria-hidden="true">${ICONS[ic]}</div>`; }).join("")}</div></div></div>
+${SLIDES.map((s, i) => { const sec = sections.find((x) => x.id === s.cat); const links = s.items.map((sl) => `<li><a href="products/${sl}.html">${esc(bySlug[sl].name)}</a></li>`).join(""); const ph = s.items.slice(0, 2).map((sl, k) => { const q = bySlug[sl]; return q.image ? `<a class="cph c${k + 1}" href="products/${sl}.html" aria-label="${esc(q.name)}"><img src="${esc(imgSrc(q, ""))}" alt="${esc(q.name)}" loading="lazy" width="320" height="320" referrerpolicy="no-referrer-when-downgrade"></a>` : `<a class="cph c${k + 1}" href="products/${sl}.html" aria-label="${esc(q.name)}">${ICONS[q.icon] || ICONS.ring}</a>`; }).join(""); return `<div class="slide cs cs${i + 1}" role="group" aria-roledescription="slide" aria-label="${i + 2} of ${SLIDES.length + 1}"><div><span class="eyebrow" data-i18n="${sec.key}">${esc(sec.label)}</span><h2>${esc(s.head)}</h2><ul class="slist">${links}</ul><div class="actions"><a class="btn primary" href="#${s.cat}">See all ${esc(sec.label)} picks</a></div></div><div class="cphs">${ph}</div></div>`; }).join("")}
+</div>
+<div class="ctrl"><button type="button" id="cprev" aria-label="Previous slide">&#8249;</button><span id="ccount" aria-live="off">1 / ${SLIDES.length + 1}</span><button type="button" id="cnext" aria-label="Next slide">&#8250;</button></div>
+</section>
 <div class="chips">${chips}</div>
 <section id="flash"><div class="head"><h2 data-i18n="secFlash">Flash &amp; Fresh</h2><p data-i18n="secFlashSub">New arrivals, standout quality and limited stock. Check the store for today's price.</p></div>
 <div class="grid">${flash.map((p) => card(p, "", { flash: true })).join("")}</div></section>

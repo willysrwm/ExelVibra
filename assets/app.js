@@ -206,3 +206,22 @@
   if (sel) sel.value = start;
   render(start);
 })();
+
+(function () {
+  var track = document.getElementById("track");
+  if (!track) return;
+  var prev = document.getElementById("cprev"), next = document.getElementById("cnext"), count = document.getElementById("ccount");
+  var slides = track.children.length;
+  function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+  function update() {
+    var i = Math.min(Math.max(idx(), 0), slides - 1);
+    count.textContent = (i + 1) + " / " + slides;
+    prev.disabled = i === 0; next.disabled = i === slides - 1;
+  }
+  function go(d) { track.scrollTo({ left: (idx() + d) * track.clientWidth }); }
+  prev.addEventListener("click", function () { go(-1); });
+  next.addEventListener("click", function () { go(1); });
+  track.addEventListener("scroll", function () { window.requestAnimationFrame(update); }, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+})();

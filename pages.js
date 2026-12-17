@@ -105,6 +105,17 @@ ${config.gaId ? `<p>We use Google Analytics to count visits and see which pages 
 <p>The menu at the top of every page changes the language of the site's navigation and labels. Article text is written in English.</p>
 </div>`;
 
+  // ---------- Contact ----------
+  const contact = `<h1>Contact ExelVibra</h1>${asOf}
+<div class="prose">
+<p>Write to us at <a href="mailto:genius.biz.company@gmail.com">genius.biz.company@gmail.com</a>.</p>
+<h2 class="sec">What to write to us about</h2>
+<ul><li>A correction: a fact, a specification or a link that looks wrong.</li><li>A product you would like us to cover.</li><li>A question about how the site works or how we earn money.</li><li>A partnership or media request.</li></ul>
+<h2 class="sec">Good to know</h2>
+<p>We are an independent publisher, not a store. We cannot answer questions about an order, a delivery or a refund: please contact the store where you bought. We read every message, but we cannot promise a reply time.</p>
+<p>See also our <a href="editorial-policy.html">editorial policy</a> and our <a href="affiliate-disclosure.html">affiliate disclosure</a>.</p>
+</div>`;
+
   // ---------- 404 ----------
   const notFound = `<h1>Page not found</h1>
 <div class="prose"><p>The page you are looking for does not exist or has moved.</p></div>
@@ -117,6 +128,7 @@ ${config.gaId ? `<p>We use Google Analytics to count visits and see which pages 
     { file: "privacy.html", title: "Privacy policy | ExelVibra", desc: "What information ExelVibra collects, how your language choice is stored, and how third-party links and hosting work.", body: privacy },
     { file: "terms.html", title: "Terms of use | ExelVibra", desc: "The terms for using ExelVibra, including information-only content, third-party stores and trademarks.", body: terms },
     { file: "about.html", title: "About ExelVibra", desc: "ExelVibra is an independent publisher that explains trending products in plain words.", body: about },
+    { file: "contact.html", title: "Contact | ExelVibra", desc: "How to contact ExelVibra for a correction, a product suggestion or a partnership request.", body: contact },
     { file: "404.html", title: "Page not found | ExelVibra", desc: "This page does not exist.", body: notFound, noindex: true }
   ];
 };
