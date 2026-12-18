@@ -127,6 +127,12 @@ ${config.gaId ? `<p>We use Google Analytics to count visits and see which pages 
   const faqLd = (f) => ({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: f.map((q) => ({ "@type": "Question", name: q[0], acceptedAnswer: { "@type": "Answer", text: q[1] } })) });
   const buy = (slug, label) => `<a class="btn primary" href="${esc(bySlug[slug].affiliate)}" data-aff="${slug}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
 
+
+  const gimg = (slug, cls) => { const q = bySlug[slug]; return q && q.image ? `<a class="gimg ${cls || ""}" href="products/${slug}.html"><img src="${esc(q.image)}" alt="${esc(q.name)}" loading="lazy" width="300" height="300" referrerpolicy="no-referrer-when-downgrade"><span>Product image: Amazon</span></a>` : ""; };
+  const heroFig = (file, alt) => `<figure class="gfig"><img src="assets/${file}" alt="${esc(alt)}" width="1200" height="630"></figure>`;
+  const bar = (y, label, v4, v5, max, unit, note) => { const w = 520; const a = (v4 / max) * w, c = (v5 / max) * w; return `<text x="0" y="${y}" class="ct">${label}</text><rect x="0" y="${y + 10}" width="${a}" height="22" rx="6" class="b4"/><text x="${a + 10}" y="${y + 27}" class="ct2">Ring 4: ${note[0]} ${unit}</text><rect x="0" y="${y + 40}" width="${c}" height="22" rx="6" class="b5"/><text x="${c + 10}" y="${y + 57}" class="ct2">Ring 5: ${note[1]} ${unit}</text>`; };
+  const chart = `<figure class="gchart"><svg viewBox="0 0 760 330" role="img" aria-labelledby="ct-title ct-desc"><title id="ct-title">Oura Ring 4 and Ring 5 compared to scale</title><desc id="ct-desc">Bars show the Ring 5 is narrower, thinner and lighter than the Ring 4. Width 7.90 mm against 6.09 mm. Thickness 2.88 mm against 2.28 mm. Heaviest size 5.2 g against 2.69 g.</desc>${bar(24, "Width", 7.9, 6.09, 7.9, "mm", ["7.90", "6.09"])}${bar(124, "Thickness", 2.88, 2.28, 2.88, "mm", ["2.88", "2.28"])}${bar(224, "Weight, heaviest size", 5.2, 2.69, 5.2, "g", ["5.2", "2.69"])}</svg><figcaption>Each row is drawn to its own scale, with the Ring 4 as the full bar. Sources: The5KRunner and Tom's Guide.</figcaption></figure>`;
+
   const ouraFaq = [
     ["Is the Oura Ring 5 worth upgrading to from the Ring 4?", "Usually not. The Ring 5 is smaller, lighter and has a slightly longer battery rating, but most of the 2026 software features reach the Ring 4 as well. Upgrade if size and comfort matter to you."],
     ["Do both rings need a membership?", "Yes. Both need a paid Oura membership to unlock all features. Tom's Guide lists it at $5.99 a month, and Engadget reports about $6 a month. Check Oura's site for current terms."],
@@ -135,6 +141,7 @@ ${config.gaId ? `<p>We use Google Analytics to count visits and see which pages 
   ];
   const ouraBody = `<h1>Oura Ring 5 vs Oura Ring 4: what changed and who should upgrade</h1>${asOf}
 <p class="disc-note">We may earn a commission if you buy through links on this page, at no extra cost to you. <a href="affiliate-disclosure.html">Read our affiliate disclosure</a>.</p>
+${heroFig("guide-oura.png", "Oura Ring 5 vs Oura Ring 4 comparison")}
 <div class="prose">
 <div class="verdict"><h2>Quick answer</h2><p class="text">The Oura Ring 5 is the smaller ring: about 40% smaller than the Ring 4 by Oura's own measure. The sensors are the same type, the membership is the same, and most 2026 software features also reach the Ring 4. Buy the Ring 5 if size and comfort matter. Keep your Ring 4 if you are happy with it.</p></div>
 <h2 class="sec">Ring 5 vs Ring 4 at a glance</h2>
@@ -152,6 +159,8 @@ ${tbl(["", "Oura Ring 4", "Oura Ring 5"], [
   ["Charging", "Ring 4 charger and case", "Own size-specific USB-C charger; optional wireless charging case, sold separately"],
   ["Membership", "Required for all features", "Required for all features"]], "cmp")}
 <p class="muted">Sources: Tom's Guide, The5KRunner, Oura. Battery numbers are Oura's ratings. Tom's Guide found 5 to 6 days on its Ring 4 in use, and Engadget's reviewer saw a low-battery warning after about nine days on the Ring 5. Accuracy claims are Oura's own until independent tests confirm them.</p>
+<h2 class="sec">The size difference, to scale</h2>
+${chart}
 <h2 class="sec">What is actually new</h2>
 <ul>
 <li><strong>Size and weight.</strong> This is the main change. The ring is narrower, thinner and lighter.</li>
@@ -176,7 +185,7 @@ ${tbl(["You are", "Our take"], [
 <li>Check the price and the finish, since some finishes cost more.</li>
 <li>Check the return policy and the delivery date.</li>
 </ul>
-<div class="actions" style="margin-top:20px">${buy("oura-ring-5", "Check the Oura Ring 5 price")}<a class="btn ghost" href="products/oura-ring-5.html">Read our Oura Ring 5 review</a></div>
+<div class="gcta">${gimg("oura-ring-5", "side")}<div><p><strong>Oura Ring 5</strong></p><div class="actions">${buy("oura-ring-5", "Check the Oura Ring 5 price")}<a class="btn ghost" href="products/oura-ring-5.html">Read our Oura Ring 5 review</a></div></div></div>
 ${faqBlock(ouraFaq)}
 ${srcList([["Tom's Guide: Oura Ring 5 vs Oura Ring 4", "https://www.tomsguide.com/wellness/smart-rings/oura-ring-5-vs-oura-ring-4-whats-changed-for-the-worlds-smallest-smart-ring"], ["The5KRunner: Oura Ring 5 vs Ring 4", "https://the5krunner.com/2026/05/28/oura-ring-5-vs-ring-4-worth-it-review-opinion/"], ["Oura: Introducing Oura Ring 5", "https://ouraring.com/blog/introducing-oura-ring-5/"], ["Engadget: Oura Ring 5 review", "https://engadget.com/2201675/oura-ring-5-review"]])}
 </div>`;
@@ -190,11 +199,13 @@ ${srcList([["Tom's Guide: Oura Ring 5 vs Oura Ring 4", "https://www.tomsguide.co
   ];
   const techBody = `<h1>Best tech gifts for Christmas 2026: 3 picks and who they suit</h1>${asOf}
 <p class="disc-note">We may earn a commission if you buy through links on this page, at no extra cost to you. <a href="affiliate-disclosure.html">Read our affiliate disclosure</a>.</p>
+${heroFig("guide-tech.png", "Best tech gifts for Christmas 2026")}
 <div class="prose">
 <div class="verdict"><h2>Quick answer</h2><p class="text">For someone who wants a smart ring that is less bulky, pick the Oura Ring 5. For travelers and vloggers, pick the Canon PowerShot G7 X Mark III. For people who type a lot on their phone, pick the Clicks Power Keyboard. Each pick has a clear drawback, listed below, so you can match it to the person.</p></div>
+<div class="gstrip">${T.map((q) => gimg(q.slug)).join("")}</div>
 <h2 class="sec">The three picks side by side</h2>
 ${tbl(["Gift", "Best for", "Watch out for"], T.map((p) => [p.name, p.bestFor, p.skipIf]), "cmp")}
-${T.map((p) => `<h2 class="sec"><a href="products/${p.slug}.html">${esc(p.name)}</a></h2><p>${esc(p.short)}</p><div class="fit"><div class="yes"><strong>Strengths</strong>${esc(p.pros.slice(0, 3).join("; "))}.</div><div class="no"><strong>Drawbacks</strong>${esc(p.cons.slice(0, 3).join("; "))}.</div></div><div class="actions" style="margin-top:14px">${buy(p.slug, "Check price")}<a class="btn ghost" href="products/${p.slug}.html">Read the review</a></div>`).join("")}
+${T.map((p) => `<h2 class="sec"><a href="products/${p.slug}.html">${esc(p.name)}</a></h2><div class="gcta">${gimg(p.slug, "side")}<p>${esc(p.short)}</p></div><div class="fit"><div class="yes"><strong>Strengths</strong>${esc(p.pros.slice(0, 3).join("; "))}.</div><div class="no"><strong>Drawbacks</strong>${esc(p.cons.slice(0, 3).join("; "))}.</div></div><div class="actions" style="margin-top:14px">${buy(p.slug, "Check price")}<a class="btn ghost" href="products/${p.slug}.html">Read the review</a></div>`).join("")}
 <h2 class="sec">How to choose</h2>
 <ul class="check">
 <li>Match the gift to a habit the person already has: texting, travel photos or sleep tracking.</li>
@@ -219,8 +230,8 @@ ${srcList([["Oura: Introducing Oura Ring 5", "https://ouraring.com/blog/introduc
     { file: "privacy.html", title: "Privacy policy | ExelVibra", desc: "What information ExelVibra collects, how your language choice is stored, and how third-party links and hosting work.", body: privacy },
     { file: "terms.html", title: "Terms of use | ExelVibra", desc: "The terms for using ExelVibra, including information-only content, third-party stores and trademarks.", body: terms },
     { file: "about.html", title: "About ExelVibra", desc: "ExelVibra is an independent publisher that explains trending products in plain words.", body: about },
-    { file: "oura-ring-5-vs-oura-ring-4.html", title: "Oura Ring 5 vs Oura Ring 4: what changed | ExelVibra", desc: "Size, battery, sensors, charging and membership compared, with who should upgrade and who should keep the Ring 4.", body: ouraBody, ld: faqLd(ouraFaq) },
-    { file: "best-tech-gifts-2026.html", title: "Best tech gifts for Christmas 2026 | ExelVibra", desc: "Three tech gift picks for Christmas 2026, with who each suits, drawbacks and what to check before you buy.", body: techBody, ld: faqLd(techFaq) },
+    { file: "oura-ring-5-vs-oura-ring-4.html", title: "Oura Ring 5 vs Oura Ring 4: what changed | ExelVibra", desc: "Size, battery, sensors, charging and membership compared, with who should upgrade and who should keep the Ring 4.", og: "guide-oura.png", body: ouraBody, ld: faqLd(ouraFaq) },
+    { file: "best-tech-gifts-2026.html", title: "Best tech gifts for Christmas 2026 | ExelVibra", desc: "Three tech gift picks for Christmas 2026, with who each suits, drawbacks and what to check before you buy.", og: "guide-tech.png", body: techBody, ld: faqLd(techFaq) },
     { file: "contact.html", title: "Contact | ExelVibra", desc: "How to contact ExelVibra for a correction, a product suggestion or a partnership request.", body: contact },
     { file: "404.html", title: "Page not found | ExelVibra", desc: "This page does not exist.", body: notFound, noindex: true }
   ];

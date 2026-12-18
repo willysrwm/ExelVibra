@@ -248,7 +248,7 @@ function shell(pg) {
 <title>${esc(pg.title)}</title>
 <meta name="description" content="${esc(pg.desc)}">
 ${pg.noindex ? '<meta name="robots" content="noindex">' : ""}${url}${pg.ld ? `<script type="application/ld+json">${JSON.stringify(pg.ld)}</script>` : ""}
-${FONTS}
+${pg.og ? FONTS.replace('/assets/share.png', '/assets/' + pg.og) : FONTS}
 <link rel="stylesheet" href="${P}assets/style.css">
 </head><body>
 <div class="wrap">
