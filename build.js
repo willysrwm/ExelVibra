@@ -49,6 +49,20 @@ if (fs.existsSync(photosFile)) {
     if (!bySlug[slug].imageCredit) bySlug[slug].imageCredit = "Product image: Amazon";
   }
 }
+// stores.txt : slug | Nom de la boutique | lien https  -> boutons "Also available at" sous le bouton Amazon
+const storesFile = path.join(root, "stores.txt");
+for (const p of products) p.stores = [];
+if (fs.existsSync(storesFile)) {
+  for (const line of fs.readFileSync(storesFile, "utf8").split(/\r?\n/)) {
+    if (!line.trim() || line.trim().startsWith("#")) continue;
+    const parts = line.split("|").map((x) => x.trim());
+    if (parts.length < 3) continue;
+    const [slug, name, ...rest] = parts;
+    const url = rest.join("|").trim();
+    if (!bySlug[slug] || !name || !/^https:\/\/[^\s"'<>]+$/.test(url)) continue;
+    bySlug[slug].stores.push({ name: name.slice(0, 40), url });
+  }
+}
 const imgSrc = (p, prefix) => (p.remoteImage ? p.image : prefix + p.image);
 
 const FAVICON = '<link rel="icon" type="image/png" href="/assets/favicon.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">';
@@ -158,7 +172,8 @@ function table(headers, rows, cls) {
 
 function buildArticle(p) {
   const url = base ? `${base}/products/${p.slug}.html` : "";
-  const cta = (extra = "") => `<div class="cta-row"><a class="btn primary" href="${esc(p.affiliate)}" data-aff="${p.slug}" rel="sponsored nofollow noopener" target="_blank"><span data-i18n="price">Check price</span></a><span class="small" data-i18n="discShort">We may earn a commission if you buy through links on this page, at no extra cost to you.</span></div>${extra}`;
+  const alsoAt = p.stores && p.stores.length ? `<p class="also"><span>Also available at</span>${p.stores.map((s) => `<a class="btn ghost" href="${esc(s.url)}" data-aff="${p.slug}-${esc(s.name)}" rel="sponsored nofollow noopener" target="_blank">${esc(s.name)}</a>`).join("")}</p>` : "";
+  const cta = (extra = "") => `<div class="cta-row"><a class="btn primary" href="${esc(p.affiliate)}" data-aff="${p.slug}" rel="sponsored nofollow noopener" target="_blank"><span data-i18n="price">Check price</span></a><span class="small" data-i18n="discShort">We may earn a commission if you buy through links on this page, at no extra cost to you.</span></div>${alsoAt}${extra}`;
   const related = (p.related || []).map((s) => bySlug[s]).filter(Boolean).map((r) => card(r, "../")).join("");
   const faqLd = {
     "@context": "https://schema.org", "@type": "FAQPage",

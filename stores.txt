@@ -1,0 +1,8 @@
+# AUTRES BOUTIQUES - ExelVibra
+# Une ligne par boutique : nom-du-produit | Nom de la boutique | lien d'affiliation (https)
+# Exemple : canon-g7x-mark-iii | B&H Photo | https://www.bhphotovideo.com/...
+# Les lignes qui commencent par # sont ignorees. Les liens Amazon ne changent pas (ils restent dans products.json).
+# Tant qu'aucune ligne n'est remplie, aucun bouton supplementaire n'apparait sur le site.
+# Noms de produits possibles :
+#   oura-ring-5, canon-g7x-mark-iii, clicks-power-keyboard, shark-cryoglow, dreame-pocket-cake,
+#   shark-chillpill, lifx-mirror, owala-freesip, needoh-advent-calendar

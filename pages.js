@@ -19,7 +19,7 @@ ${asOf}
 <div class="prose"><p>Every pick below has its own review with specs, pros and cons, and the sources we used. We do not show prices because they change often. Open the store page to see today's price and delivery date.</p></div>
 ${groups.map((g) => `<h2 class="sec">${esc(g[0])}</h2><p class="muted">${esc(g[1])}</p><ul class="glist">${g[2].map((s) => bySlug[s]).filter(Boolean).map(item).join("")}</ul>`).join("")}
 <h2 class="sec">More guides</h2>
-<ul><li><a href="best-tech-gifts-2026.html">Best tech gifts for Christmas 2026</a></li><li><a href="oura-ring-5-vs-oura-ring-4.html">Oura Ring 5 vs Oura Ring 4: what changed</a></li></ul>
+<ul><li><a href="best-tech-gifts-2026.html">Best tech gifts for Christmas 2026</a></li><li><a href="oura-ring-5-vs-oura-ring-4.html">Oura Ring 5 vs Oura Ring 4: what changed</a></li><li><a href="canon-g7x-vs-phone-camera.html">Canon G7 X Mark III vs your phone</a></li><li><a href="top-5-travel-gifts-2026.html">Top 5 travel gifts for 2026</a></li><li><a href="how-to-choose-your-oura-ring-size.html">How to choose your Oura ring size</a></li></ul>
 <h2 class="sec">Before you order</h2>
 <ul class="check">
 <li>Check the delivery date against Christmas. Some items, such as the NeeDoh advent calendar, were reported hard to find.</li>
@@ -128,6 +128,7 @@ ${config.gaId ? `<p>We use Google Analytics to count visits and see which pages 
   const buy = (slug, label) => `<a class="btn primary" href="${esc(bySlug[slug].affiliate)}" data-aff="${slug}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
 
 
+  const also = (slug) => { const st = bySlug[slug].stores || []; return st.length ? `<p class="also"><span>Also available at</span>${st.map((s) => `<a class="btn ghost" href="${esc(s.url)}" rel="sponsored nofollow noopener" target="_blank">${esc(s.name)}</a>`).join("")}</p>` : ""; };
   const gimg = (slug, cls) => { const q = bySlug[slug]; return q && q.image ? `<a class="gimg ${cls || ""}" href="products/${slug}.html"><img src="${esc(q.image)}" alt="${esc(q.name)}" loading="lazy" width="300" height="300" referrerpolicy="no-referrer-when-downgrade"><span>Product image: Amazon</span></a>` : ""; };
   const heroFig = (file, alt) => `<figure class="gfig"><img src="assets/${file}" alt="${esc(alt)}" width="1200" height="630"></figure>`;
   const bar = (y, label, v4, v5, max, unit, note) => { const w = 520; const a = (v4 / max) * w, c = (v5 / max) * w; return `<text x="0" y="${y}" class="ct">${label}</text><rect x="0" y="${y + 10}" width="${a}" height="22" rx="6" class="b4"/><text x="${a + 10}" y="${y + 27}" class="ct2">Ring 4: ${note[0]} ${unit}</text><rect x="0" y="${y + 40}" width="${c}" height="22" rx="6" class="b5"/><text x="${c + 10}" y="${y + 57}" class="ct2">Ring 5: ${note[1]} ${unit}</text>`; };
@@ -180,7 +181,7 @@ ${tbl(["You are", "Our take"], [
 <p class="muted">The upgrade advice follows The5KRunner's verdict, which we find reasonable.</p>
 <h2 class="sec">Before you buy</h2>
 <ul class="check">
-<li>Order a sizing kit. Your finger size can change.</li>
+<li>Order a sizing kit. Your finger size can change. See <a href="how-to-choose-your-oura-ring-size.html">how to choose your Oura ring size</a>.</li>
 <li>Budget for the membership, which is a recurring cost.</li>
 <li>Check the price and the finish, since some finishes cost more.</li>
 <li>Check the return policy and the delivery date.</li>
@@ -205,7 +206,7 @@ ${heroFig("guide-tech.png", "Best tech gifts for Christmas 2026")}
 <div class="gstrip">${T.map((q) => gimg(q.slug)).join("")}</div>
 <h2 class="sec">The three picks side by side</h2>
 ${tbl(["Gift", "Best for", "Watch out for"], T.map((p) => [p.name, p.bestFor, p.skipIf]), "cmp")}
-${T.map((p) => `<h2 class="sec"><a href="products/${p.slug}.html">${esc(p.name)}</a></h2><div class="gcta">${gimg(p.slug, "side")}<p>${esc(p.short)}</p></div><div class="fit"><div class="yes"><strong>Strengths</strong>${esc(p.pros.slice(0, 3).join("; "))}.</div><div class="no"><strong>Drawbacks</strong>${esc(p.cons.slice(0, 3).join("; "))}.</div></div><div class="actions" style="margin-top:14px">${buy(p.slug, "Check price")}<a class="btn ghost" href="products/${p.slug}.html">Read the review</a></div>`).join("")}
+${T.map((p) => `<h2 class="sec"><a href="products/${p.slug}.html">${esc(p.name)}</a></h2><div class="gcta">${gimg(p.slug, "side")}<p>${esc(p.short)}</p></div><div class="fit"><div class="yes"><strong>Strengths</strong>${esc(p.pros.slice(0, 3).join("; "))}.</div><div class="no"><strong>Drawbacks</strong>${esc(p.cons.slice(0, 3).join("; "))}.</div></div><div class="actions" style="margin-top:14px">${buy(p.slug, "Check price")}<a class="btn ghost" href="products/${p.slug}.html">Read the review</a></div>${also(p.slug)}`).join("")}
 <h2 class="sec">How to choose</h2>
 <ul class="check">
 <li>Match the gift to a habit the person already has: texting, travel photos or sleep tracking.</li>
@@ -216,6 +217,149 @@ ${T.map((p) => `<h2 class="sec"><a href="products/${p.slug}.html">${esc(p.name)}
 <p>See the full list in our <a href="guides.html">Christmas 2026 gift guide</a>. If you are considering the Oura Ring, read our <a href="oura-ring-5-vs-oura-ring-4.html">Oura Ring 5 vs Ring 4 comparison</a>.</p>
 ${faqBlock(techFaq)}
 ${srcList([["Oura: Introducing Oura Ring 5", "https://ouraring.com/blog/introducing-oura-ring-5/"], ["Engadget: Oura Ring 5 review", "https://engadget.com/2201675/oura-ring-5-review"], ["Canon Europe: PowerShot G7 X Mark III specifications", "https://www.canon-europe.com/cameras/powershot-g7-x-mark-iii/specifications/"], ["TechCrunch: Clicks Power Keyboard launch", "https://techcrunch.com/2026/01/02/clicks-debuts-its-own-take-on-the-blackberry-smartphone-plus-a-79-snap-on-mobile-keyboard/"], ["TechRadar: Clicks Power Keyboard", "https://www.techradar.com/phones/phone-accessories/the-new-clicks-power-keyboard-can-turn-your-phone-into-a-blackberry-and-it-doubles-as-a-wireless-charger-too"]])}
+</div>`;
+
+  // ---------- Guide: Canon G7 X Mark III vs phone ----------
+  const canon = bySlug["canon-g7x-mark-iii"];
+  const canonFaq = [
+    ["Is the Canon PowerShot G7 X Mark III better than a phone camera?", "It depends on your phone and on what you shoot. Canon lists a 1.0-type sensor and a 24-100 mm equivalent f/1.8-2.8 zoom lens, which can help in dim light and with optical zoom. Phones process images heavily, so compare sample photos from both before you decide."],
+    ["Does the camera have a viewfinder?", "No. You frame on the 3.0 in tilting touchscreen."],
+    ["How long does the battery last?", "Canon rates it at about 265 shots, or about 320 in Eco mode. Plan on a spare battery for a full day out."],
+    ["Can I plug in a microphone?", "Yes. It has a 3.5 mm microphone input."],
+    ["Can it live stream to YouTube?", "Canon's page says YouTube live streaming is not included on units shipped from August 2025. Confirm this with the seller if streaming matters to you."]
+  ];
+  const canonBody = `<h1>Canon PowerShot G7 X Mark III vs your phone: when a pocket camera is worth it</h1>${asOf}
+<p class="disc-note">We may earn a commission if you buy through links on this page, at no extra cost to you. <a href="affiliate-disclosure.html">Read our affiliate disclosure</a>. We have not tested this camera ourselves.</p>
+${heroFig("guide-canon.png", "Canon PowerShot G7 X Mark III compared with a phone camera")}
+<div class="prose">
+<div class="verdict"><h2>Quick answer</h2><p class="text">If your phone already shoots the photos and videos you like, keep it. The G7 X Mark III makes sense when you want optical zoom, a bright lens, a microphone input or a tilting screen to film yourself, and you accept a shorter battery life and no viewfinder. We compare the camera's published specs with a checklist you can run on your own phone, because phones differ a lot.</p></div>
+<div class="gcta">${gimg("canon-g7x-mark-iii", "side")}<div><p><strong>Canon PowerShot G7 X Mark III</strong></p><div class="actions">${buy("canon-g7x-mark-iii", "Check the Canon price")}<a class="btn ghost" href="products/canon-g7x-mark-iii.html">Read our review</a></div>${also("canon-g7x-mark-iii")}</div></div>
+<h2 class="sec">What the camera offers, and what to check on your phone</h2>
+<p>Canon's figures are on the left. We do not quote numbers for phones, since every model is different. Look up the same line on your phone's spec sheet.</p>
+${tbl(["Feature", "Canon G7 X Mark III (Canon)", "Check on your phone"], [
+  ["Sensor", "1.0-type stacked CMOS, about 20.1 MP", "Sensor size of the main camera. Some phones use 1-inch-type sensors, many use smaller ones."],
+  ["Lens", "24-100 mm equivalent, f/1.8-2.8, 4.2x optical zoom", "Is there a dedicated telephoto camera, and what is its real optical zoom?"],
+  ["Stabilization", "Optical, about 4 stops, plus 5-axis dynamic IS", "Does the main camera stabilize optically?"],
+  ["Video", "4K, and Full HD at 120 fps", "Maximum 4K frame rate and slow-motion options."],
+  ["Audio", "3.5 mm microphone input", "Does it need an adapter for an external microphone?"],
+  ["Screen", "3.0 in tilting touchscreen", "Does the rear camera let you see yourself? Usually only the front camera does."],
+  ["Battery", "About 265 shots (about 320 in Eco mode)", "Your phone also runs calls, maps and messages, so filming drains it for everything else."],
+  ["Size", "About 304 g with battery and card, pocketable", "Always with you, no extra object to carry."]
+], "cmp")}
+<h2 class="sec">Where the Canon can help</h2>
+<ul class="check">
+<li><strong>Optical zoom.</strong> A 24-100 mm equivalent lens zooms without cropping the picture.</li>
+<li><strong>Dim rooms.</strong> A larger sensor and an f/1.8 lens at the wide end help when the light is low, according to Canon's specs. Check sample photos to see the difference on your own subjects.</li>
+<li><strong>Sound.</strong> The 3.5 mm microphone input matters if you film talking videos.</li>
+<li><strong>Filming yourself.</strong> The tilting touchscreen lets you check your framing.</li>
+<li><strong>Fast action.</strong> It shoots about 20 frames per second in burst mode.</li>
+</ul>
+<h2 class="sec">Where your phone wins</h2>
+<ul class="check">
+<li><strong>It is already in your pocket.</strong> The best camera is the one you have with you.</li>
+<li><strong>Sharing.</strong> Photos are on the device you use to post them.</li>
+<li><strong>Battery.</strong> The camera is rated at about 265 shots, and it has no viewfinder.</li>
+<li><strong>Cost.</strong> A camera is an extra purchase, plus a spare battery and a memory card.</li>
+</ul>
+<h2 class="sec">A 10-minute test before you buy</h2>
+<ol>
+<li>Pick three scenes you shoot often: a dim restaurant, a far subject, and a person talking.</li>
+<li>Shoot them with your phone and save the files.</li>
+<li>Look up sample photos of the G7 X Mark III in the same conditions, from a source you trust.</li>
+<li>Compare on a large screen, not only on the phone.</li>
+<li>If you cannot see a difference you care about, keep your money.</li>
+</ol>
+<h2 class="sec">Who should buy it</h2>
+<div class="fit"><div class="yes"><strong>Good fit</strong>${esc(canon.bestFor)}</div><div class="no"><strong>Skip it if</strong>${esc(canon.skipIf)}</div></div>
+<p class="muted">The camera first launched in 2019, so it is not new. Canon's page also notes that live streaming to YouTube is not included on units shipped from August 2025.</p>
+<div class="gcta">${gimg("canon-g7x-mark-iii", "side")}<div><div class="actions">${buy("canon-g7x-mark-iii", "Check the Canon price")}</div>${also("canon-g7x-mark-iii")}</div></div>
+<p>More gift ideas: <a href="best-tech-gifts-2026.html">best tech gifts for Christmas 2026</a> and <a href="top-5-travel-gifts-2026.html">top 5 travel gifts</a>.</p>
+${faqBlock(canonFaq)}
+${srcList([["Canon Europe: PowerShot G7 X Mark III specifications", "https://www.canon-europe.com/cameras/powershot-g7-x-mark-iii/specifications/"]])}
+</div>`;
+
+  // ---------- Guide: Top 5 travel gifts ----------
+  const TT = [
+    ["canon-g7x-mark-iii", "Pocket-sized, with a zoom lens and 4K video. Best when the traveler wants better photos and videos than a phone gives them.", "Battery is rated at about 265 shots, so bring a spare."],
+    ["dreame-pocket-cake", "Folds to about the size of a phone and weighs about 300 g, so it fits in a carry-on.", "Check the voltage for your countries of travel. The launch details do not state it."],
+    ["owala-freesip", "A cold-drink bottle for airports, hikes and city days, with a locking lid.", "Not for hot drinks, and the bottle needs hand-washing."],
+    ["clicks-power-keyboard", "Physical keys for long emails and messages on the road, with a built-in battery that can charge the phone.", "Needs a phone or case with MagSafe or Qi2 magnets."],
+    ["oura-ring-5", "Light and small, with 6 to 9 days of battery (Oura), so there is less to charge on a trip.", "Needs a paid membership for full features, and the right ring size."]
+  ];
+  const travelFaq = [
+    ["How did you rank these five gifts?", "By how easily each one travels: size, weight, how often a traveler would use it, and how many conditions it needs. It is our editorial judgment, not a test result. We have not tested these products."],
+    ["Will these arrive before Christmas?", "We cannot promise delivery dates. Check the delivery estimate on the store page before you order. If it is too late, a printed note or a card in a gift box works as a placeholder."],
+    ["Which gift needs the most preparation?", "The Oura Ring. The ring size matters, so order a sizing kit first. See our guide to choosing your Oura ring size."],
+    ["Is the hair dryer safe to use abroad?", "Check the voltage of the exact version you buy. Launch details for the Dreame Pocket Cake do not say, and voltage can differ by region."]
+  ];
+  const travelBody = `<h1>Top 5 travel gifts for 2026: small, useful and easy to pack</h1>${asOf}
+<p class="disc-note">We may earn a commission if you buy through links on this page, at no extra cost to you. <a href="affiliate-disclosure.html">Read our affiliate disclosure</a>. We have not tested these products ourselves.</p>
+${heroFig("guide-travel.png", "Top 5 travel gifts for 2026")}
+<div class="prose">
+<div class="verdict"><h2>Quick answer</h2><p class="text">Our top pick is the Canon PowerShot G7 X Mark III for people who take photos and videos. The Dreame Pocket Cake is the best pick for packing light. The Owala FreeSip is the easiest everyday gift. The Clicks Power Keyboard and the Oura Ring 5 are better for people who already use compatible gear. Every pick has a condition, listed below.</p></div>
+<div class="gstrip">${TT.map((r) => gimg(r[0])).join("")}</div>
+<h2 class="sec">How we ranked them</h2>
+<p>We looked at size and weight, how often a traveler would use the item, and how many conditions the buyer must check first. This is our own judgment based on published specs and reviews, not a lab test.</p>
+${TT.map((r, i) => { const p = bySlug[r[0]]; return `<h2 class="sec">${i + 1}. <a href="products/${p.slug}.html">${esc(p.name)}</a></h2><div class="gcta">${gimg(p.slug, "side")}<div><p>${esc(r[1])}</p><p><strong>Watch out for:</strong> ${esc(r[2])}</p><div class="actions">${buy(p.slug, "Check price")}<a class="btn ghost" href="products/${p.slug}.html">Read the review</a></div>${also(p.slug)}</div></div>`; }).join("")}
+<h2 class="sec">At a glance</h2>
+${tbl(["Rank", "Gift", "Best for", "Watch out for"], TT.map((r, i) => [String(i + 1), bySlug[r[0]].name, bySlug[r[0]].bestFor, bySlug[r[0]].skipIf]), "cmp")}
+<h2 class="sec">Before you order</h2>
+<ul class="check">
+<li>Check the delivery date. Christmas is close, so some orders may arrive after it.</li>
+<li>Check compatibility: the Clicks keyboard needs MagSafe or Qi2 magnets.</li>
+<li>Check the ring size before buying the Oura Ring: <a href="how-to-choose-your-oura-ring-size.html">how to choose your Oura ring size</a>.</li>
+<li>Check the return policy and keep the receipt.</li>
+</ul>
+<p>See also: <a href="canon-g7x-vs-phone-camera.html">Canon G7 X Mark III vs your phone</a> and the full <a href="guides.html">Christmas 2026 gift guide</a>.</p>
+${faqBlock(travelFaq)}
+${srcList([["Canon Europe: PowerShot G7 X Mark III specifications", "https://www.canon-europe.com/cameras/powershot-g7-x-mark-iii/specifications/"], ["Gizmochina: Dreame Pocket Cake launch", "https://www.gizmochina.com/2026/05/11/dreame-pocket-p10-cake-hair-dryer-launched-specs-price/"], ["REI: Owala FreeSip 24 fl oz listing", "https://www.rei.com/product/207322/owala-freesip-vacuum-water-bottle-24-fl-oz?sku=2073220004"], ["TechCrunch: Clicks Power Keyboard launch", "https://techcrunch.com/2026/01/02/clicks-debuts-its-own-take-on-the-blackberry-smartphone-plus-a-79-snap-on-mobile-keyboard/"], ["Oura: Introducing Oura Ring 5", "https://ouraring.com/blog/introducing-oura-ring-5/"]])}
+</div>`;
+
+  // ---------- Tutorial: choose your Oura ring size ----------
+  const ringFaq = [
+    ["Is my usual ring size the same as my Oura size?", "Not necessarily. Tom's Guide notes that smart ring sizes do not match standard ring sizes, and its author's usual size did not map directly. Test the sizers instead."],
+    ["How long should I wear the sizing ring?", "Oura recommends 24 hours, because finger size changes during the day. Tom's Guide says hands are usually most swollen in the morning."],
+    ["Which finger should I use?", "Oura says the ring can be worn on the index, middle or ring finger. Try more than one finger, and avoid a finger with a large knuckle if you can."],
+    ["What if I am between two sizes?", "Oura's page says to choose a size that slides over the knuckle but is not loose at the base of the finger. Test both sizes for 24 hours each and pick the one that stays comfortable."],
+    ["What if the size is wrong after I buy?", "Tom's Guide reports a 30-day return or exchange policy for the Oura Ring 4. Check Oura's current terms for the Ring 5 before you order."]
+  ];
+  const ringBody = `<h1>How to choose your Oura ring size: a step-by-step fit test</h1>${asOf}
+<p class="disc-note">We may earn a commission if you buy through links on this page, at no extra cost to you. <a href="affiliate-disclosure.html">Read our affiliate disclosure</a>.</p>
+${heroFig("guide-ring.png", "How to choose your Oura ring size")}
+<div class="prose">
+<div class="verdict"><h2>Quick answer</h2><p class="text">Use the sizing kit, warm your hands first, and wear each candidate size for 24 hours on one finger. Choose the size that slides over your knuckle, does not spin freely, and does not feel tight when your hands are warm or swollen. Do not rely on your usual ring size.</p></div>
+<div class="gcta">${gimg("oura-ring-5", "side")}<div><p><strong>Oura Ring 5</strong></p><div class="actions">${buy("oura-ring-5", "Check the Oura Ring 5 price")}<a class="btn ghost" href="products/oura-ring-5.html">Read our review</a></div>${also("oura-ring-5")}</div></div>
+<h2 class="sec">Step by step</h2>
+<ol>
+<li><strong>Get a sizing kit.</strong> Oura includes a sizing kit with a ring purchase. Tom's Guide describes the Ring 4 kit as about $10 at retailers such as Best Buy, with a gift card included, and says Oura waives the cost if you add it when you buy the Ring 4. Check the current terms for the Ring 5.</li>
+<li><strong>Warm your hands.</strong> Fingers are smallest when cold, says Oura. Wear a sweater or gloves for a couple of minutes first, so you do not pick a size that gets tight when your hands warm up.</li>
+<li><strong>Pick a finger.</strong> Oura recommends the index, middle or ring finger, either hand. Avoid a finger with a large knuckle if you can.</li>
+<li><strong>Try several sizes.</strong> Smart ring sizes do not match standard ring sizes, so try more than one size and more than one finger.</li>
+<li><strong>Do the fist test.</strong> Make a fist and look for a gap under the ring. Tom's Guide says a gap means you should size down or try another finger.</li>
+<li><strong>Check the sensors.</strong> The three bumps inside the ring are infrared sensors. Oura says they should rest snugly against the palm side of your finger, in direct skin contact.</li>
+<li><strong>Wear it for 24 hours.</strong> Finger size changes through the day and night. The best size fits comfortably in the morning, in the evening and after exercise.</li>
+<li><strong>Order the size that held up.</strong> If you are unsure, test your two best sizes one after the other.</li>
+</ol>
+<h2 class="sec">Too tight or too loose?</h2>
+<div class="fit"><div class="no"><strong>Too tight</strong>It is uncomfortable, it does not come off without twisting or soap or lotion, or it does not turn at the base of your finger.</div><div class="no"><strong>Too loose</strong>It slides off when your fingers are relaxed, it spins freely at the base, or the sensor bumps do not touch your skin when your fingers are relaxed.</div></div>
+<p class="muted">Both lists come from Oura's sizing page. Tom's Guide adds that a wrong size can cause discomfort and unreliable health data.</p>
+<h2 class="sec">Tips for large knuckles and thin fingers</h2>
+<ul class="check">
+<li>Choose a size that slides over the knuckle but is not loose at the base of the finger, as Oura advises.</li>
+<li>Test on a finger with a smaller knuckle if one is available.</li>
+<li>Test again in the morning and in the evening.</li>
+</ul>
+<h2 class="sec">Mistakes to avoid</h2>
+<ul class="check">
+<li>Assuming your usual ring size applies.</li>
+<li>Checking the fit for a few minutes only.</li>
+<li>Ignoring a gap in the fist test.</li>
+<li>Picking a size when your hands are cold.</li>
+</ul>
+<p>Still deciding between models? Read <a href="oura-ring-5-vs-oura-ring-4.html">Oura Ring 5 vs Oura Ring 4</a>. For other ideas, see our <a href="top-5-travel-gifts-2026.html">top 5 travel gifts</a>.</p>
+<div class="gcta">${gimg("oura-ring-5", "side")}<div><div class="actions">${buy("oura-ring-5", "Check the Oura Ring 5 price")}</div>${also("oura-ring-5")}</div></div>
+${faqBlock(ringFaq)}
+${srcList([["Oura: Choose your ring size", "https://ouraring.com/blog/choose-your-ring-size"], ["Tom's Guide: How to use the Oura Ring sizing kit", "https://www.tomsguide.com/wellness/smart-rings/buying-an-oura-ring-4-heres-how-ouras-sizing-kit-works"]])}
 </div>`;
 
   // ---------- 404 ----------
@@ -232,6 +376,9 @@ ${srcList([["Oura: Introducing Oura Ring 5", "https://ouraring.com/blog/introduc
     { file: "about.html", title: "About ExelVibra", desc: "ExelVibra is an independent publisher that explains trending products in plain words.", body: about },
     { file: "oura-ring-5-vs-oura-ring-4.html", title: "Oura Ring 5 vs Oura Ring 4: what changed | ExelVibra", desc: "Size, battery, sensors, charging and membership compared, with who should upgrade and who should keep the Ring 4.", og: "guide-oura.png", body: ouraBody, ld: faqLd(ouraFaq) },
     { file: "best-tech-gifts-2026.html", title: "Best tech gifts for Christmas 2026 | ExelVibra", desc: "Three tech gift picks for Christmas 2026, with who each suits, drawbacks and what to check before you buy.", og: "guide-tech.png", body: techBody, ld: faqLd(techFaq) },
+    { file: "canon-g7x-vs-phone-camera.html", title: "Canon G7 X Mark III vs your phone: is it worth it? | ExelVibra", desc: "A pocket camera against your phone: sensor, zoom, video, sound and battery, plus a 10-minute test to run before you buy.", og: "guide-canon.png", body: canonBody, ld: faqLd(canonFaq) },
+    { file: "top-5-travel-gifts-2026.html", title: "Top 5 travel gifts for 2026 | ExelVibra", desc: "Five travel gift picks, ranked by how well they pack and how often a traveler will use them, with what to check before you order.", og: "guide-travel.png", body: travelBody, ld: faqLd(travelFaq) },
+    { file: "how-to-choose-your-oura-ring-size.html", title: "How to choose your Oura ring size | ExelVibra", desc: "A step-by-step fit test with the Oura sizing kit: when to measure, which finger, the fist test and signs of a wrong size.", og: "guide-ring.png", body: ringBody, ld: faqLd(ringFaq) },
     { file: "contact.html", title: "Contact | ExelVibra", desc: "How to contact ExelVibra for a correction, a product suggestion or a partnership request.", body: contact },
     { file: "404.html", title: "Page not found | ExelVibra", desc: "This page does not exist.", body: notFound, noindex: true }
   ];
